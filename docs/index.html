@@ -1,36 +1,377 @@
 <!doctype html>
-<html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142d45"><meta name="description" content="DQB Academy — прототип платформы обучения операторов дронов. Онлайн-теория и практика в Павлодаре."><title>DQB Academy — учитесь управлять дронами</title><link rel="stylesheet" href="styles.css?v=20261109b"><link rel="stylesheet" href="anatomy.css?v=20261110"><script src="app.js?v=20261110" defer></script></head>
-<body>
-<a class="skip" href="#main">К содержанию</a>
-<div class="announcement"><div class="container"><span>Онлайн по Казахстану <span class="dot">·</span> Практика в Павлодаре</span><span class="preview-label">ПРОТОТИП · СКОРО ЗАПУСК</span></div></div>
-<header class="header"><div class="container header-inner"><a href="index.html" class="brand" aria-label="DQB Academy — главная"><img src="assets/dqb-logo.svg" alt="DQB Group" width="46" height="46"><span class="brand-divider"></span><span><strong>ACADEMY</strong><small>Школа операторов дронов</small></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">☰</button><nav id="nav" class="navigation" aria-label="Основная навигация"><a href="#programs">Программы</a><a href="#learning">Как учимся</a><a href="#practice">Практика</a><a class="button small outline" href="simulator/index.html">Онлайн FPV-симулятор</a><a href="#faq">Вопросы</a><a class="button small outline" href="cabinet.html">Личный кабинет <span aria-hidden="true">↗</span></a></nav></div></header>
-<main id="main">
-<section class="hero container" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> НОВОЕ НАПРАВЛЕНИЕ DQB GROUP</div><h1 id="hero-title">От первого взлёта<br>до <span>уверенного<br>пилотирования.</span></h1><p>Научитесь понимать свой дрон, планировать полёты и управлять безопасно. Теория онлайн + оффлайн. Практика в Павлодаре.</p><div class="hero-actions"><a class="button primary" href="#programs">Выбрать программу <span aria-hidden="true">↗</span></a><button class="button white" data-quiz>Помогите выбрать</button></div><div class="hero-note"><span class="mini-icon">✓</span> Для себя, для работы и для вашей команды</div></div><div class="hero-art"><div class="hero-orbit"></div><img src="assets/hero-pilot-v1.png" alt="Пилот с пультом управления и квадрокоптером" fetchpriority="high"><div class="flight-tag"><span class="status-dot"></span><span>Ваш маршрут в авиацию<small>Начните с основ. Растите с практикой.</small></span></div></div><span class="hero-coordinate" aria-hidden="true">52°17′ N · 76°57′ E / PAVLODAR</span></section>
-<div class="container benefit-strip"><div><span class="benefit-number">01</span><span><strong>В вашем темпе</strong><small>Онлайн-теория без привязки к месту</small></span></div><div><span class="benefit-number">02</span><span><strong>От знаний к полёту</strong><small>Практика с инструктором</small></span></div><div><span class="benefit-number">03</span><span><strong>Всё на одной платформе</strong><small>Уроки, тесты и ваши документы</small></span></div></div>
-<section id="anatomy" class="anatomy" data-anatomy aria-labelledby="anatomy-title" data-model="DJI Mini 3 Pro" data-intro="Прокрутите вниз — дрон разберётся на 8 узлов. Потяните модель, чтобы повернуть её."><div class="anatomy-sticky"><picture class="anatomy-poster"><img src="assets/anatomy/anatomy-poster.webp" alt="3D-модель квадрокоптера DJI Mini 3 Pro в разобранном виде: пропеллеры, моторы, статоры с обмотками, лучи, корпус, аккумулятор, датчики обзора и камера на подвесе" loading="lazy" decoding="async" width="1200" height="675"></picture><canvas class="anatomy-canvas" aria-hidden="true"></canvas><span class="anatomy-loader" aria-hidden="true"></span><span class="anatomy-pin" aria-hidden="true"></span><div class="container anatomy-ui"><div class="anatomy-copy"><div class="eyebrow">КАК УСТРОЕН КВАДРОКОПТЕР</div><h2 id="anatomy-title">Разберите дрон<br>по деталям.</h2><ol class="anatomy-parts">
-<li data-part="props"><button type="button"><span>01</span><b class="anatomy-part-name">Пропеллеры</b></button><p class="anatomy-part-text">Быстросъёмные лопасти. Соседние винты вращаются в разные стороны и гасят реактивный момент — так дрон не закручивается на месте.</p></li>
-<li data-part="motors"><button type="button"><span>02</span><b class="anatomy-part-name">Моторы</b></button><p class="anatomy-part-text">Бесколлекторные моторы: снаружи вращается колокол с магнитами, к нему крепится пропеллер.</p></li>
-<li data-part="coils"><button type="button"><span>03</span><b class="anatomy-part-name">Статор с обмотками</b></button><p class="anatomy-part-text">Неподвижная часть мотора. Ток в медных обмотках создаёт магнитное поле, которое раскручивает колокол.</p></li>
-<li data-part="arms"><button type="button"><span>04</span><b class="anatomy-part-name">Лучи</b></button><p class="anatomy-part-text">Складные лучи. В сложенном виде дрон занимает 145 × 90 × 62 мм.</p></li>
-<li data-part="top"><button type="button"><span>05</span><b class="anatomy-part-name">Верхний корпус</b></button><p class="anatomy-part-text">Лёгкий пластиковый корпус: взлётная масса меньше 249 г.</p></li>
-<li data-part="battery"><button type="button"><span>06</span><b class="anatomy-part-name">Аккумулятор</b></button><p class="anatomy-part-text">Вставляется сзади. 2453 мА·ч, 7,38 В — до 34 минут полёта.</p></li>
-<li data-part="vision"><button type="button"><span>07</span><b class="anatomy-part-name">Датчики обзора</b></button><p class="anatomy-part-text">Камеры обзора помогают замечать препятствия: дрон видит их спереди, сзади и снизу.</p></li>
-<li data-part="gimbal"><button type="button"><span>08</span><b class="anatomy-part-name">Камера на подвесе</b></button><p class="anatomy-part-text">3-осевой подвес и матрица 1/1,3″, 48 Мп. Подвес гасит вибрации и держит горизонт.</p></li>
-</ol></div><div class="anatomy-caption" aria-live="polite"><span class="anatomy-counter" data-anatomy-counter>Собран · 8 узлов</span><h3 data-anatomy-title>DJI Mini 3 Pro</h3><p data-anatomy-text>Прокрутите вниз — дрон разберётся на 8 узлов. Потяните модель, чтобы повернуть её.</p></div><div class="anatomy-hint" aria-hidden="true"><span class="anatomy-mouse"></span>Прокрутите, чтобы разобрать <i>·</i> Потяните, чтобы повернуть</div><small class="anatomy-note">3D-модель «DJI 3 mini Pro» — <a href="https://skfb.ly/oGJ7L" target="_blank" rel="noopener noreferrer">wishmaster88</a>, лицензия <a href="https://creativecommons.org/licenses/by/4.0/deed.ru" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Модель сжата и разделена на узлы. Учебная иллюстрация, DJI — товарный знак SZ DJI Technology.</small></div></div></section>
-<section id="programs" class="section container"><div class="section-heading"><div><div class="eyebrow">ПРОГРАММЫ ОБУЧЕНИЯ</div><h2>Выберите свою высоту.</h2><p>От знакомства с дроном до профессиональной подготовки.</p></div><span class="quiet-pill">Предварительные цены</span></div><div class="pricing-grid">
-<article class="price-card"><div class="plan-symbol" aria-hidden="true">01 / START</div><h3>EASY Онлайн</h3><p class="plan-description">Разберитесь в основах и подготовьтесь к первым полётам.</p><div class="price">27 500 <span>₸</span></div><div class="price-caption">Онлайн · самостоятельное обучение</div><ul class="check-list"><li>Видеоуроки и учебные материалы</li><li>Тесты для закрепления знаний</li><li>Внутренний итоговый экзамен</li><li>Документ об окончании курса</li></ul><button class="button outline full" data-plan="online">Выбрать онлайн <span>↗</span></button><small class="card-footnote">Без практических занятий</small></article>
-<article class="price-card featured"><span class="card-ribbon">ТЕОРИЯ + РЕАЛЬНЫЕ ПОЛЁТЫ</span><div class="plan-symbol" aria-hidden="true">02 / TAKE OFF</div><h3>EASY Практика</h3><p class="plan-description">Изучите основы и закрепите их за пультом настоящего дрона.</p><div class="price">45 000 <span>₸</span></div><div class="price-caption">Онлайн + практика в Павлодаре</div><ul class="check-list"><li>Всё из программы EASY Онлайн</li><li><strong>5 групповых практических занятий</strong></li><li>Подготовка дрона, взлёт и посадка</li><li>Обратная связь от инструктора</li></ul><button class="button primary full" data-plan="practice">Выбрать теорию и практику <span>↗</span></button><small class="card-footnote">Для тех, кто хочет попробовать в деле</small></article>
-<article class="price-card"><div class="plan-symbol" aria-hidden="true">03 / PROFESSIONAL</div><h3>MID-M</h3><p class="plan-description">Комплексная подготовка для профессиональной работы с мультиротором.</p><div class="price">310 000 <span>₸</span></div><div class="price-caption">Теория + практика + сопровождение</div><ul class="check-list"><li>Теоретическая подготовка</li><li>Практика на мультироторе</li><li>Подготовка пакета документов</li><li>Организация независимого экзамена</li></ul><button class="button outline full" data-plan="mid">Выбрать MID-M <span>↗</span></button><small class="card-footnote">Порядок и стоимость экзамена уточняются</small></article>
-</div><div class="corporate"><div class="corporate-icon" aria-hidden="true">↗</div><div><h3>Обучение для вашей команды</h3><p>Групповая подготовка, техника заказчика и отчётность для компании.</p></div><a class="button white" href="mailto:info@dqb.kz?subject=Корпоративное%20обучение%20БАС">Обсудить программу <span>↗</span></a><span class="corporate-price">По расчёту</span></div>
-<div class="turnkey"><img src="assets/turnkey-support-v1.png" alt="Документы, маршрут полёта и дрон" loading="lazy"><div><div class="eyebrow">ДОПОЛНИТЕЛЬНАЯ ОПЦИЯ</div><h3>С документами тоже поможем.</h3><p>Добавьте сопровождение «Под ключ»: помощь с постановкой дрона на учёт, подготовкой заявок и разбором разрешений для вашего сценария полётов.</p><div class="turnkey-bottom"><span class="addon-price">+12 500 ₸ <small>к выбранной программе</small></span><button class="text-button" data-turnkey>Что входит <span>↗</span></button></div></div></div><p class="disclaimer">Направление готовится к запуску. Цены, состав программ и порядок итоговой аттестации предварительные. Документ об окончании курса не заменяет разрешения на полёты. Статус одобрения учебной организации ААК в прототипе не заявляется.</p></section>
-<section id="learning" class="section learning-section"><div class="container"><div class="section-heading"><div><div class="eyebrow">КАК УСТРОЕНО ОБУЧЕНИЕ</div><h2>Понятный путь. Шаг за шагом.</h2></div><a href="cabinet.html" class="text-button">Посмотреть демо-кабинет <span>↗</span></a></div><div class="steps"><article><span>01</span><h3>Выберите программу</h3><p>Основы, теория с практикой или профессиональный маршрут.</p></article><article><span>02</span><h3>Изучайте онлайн</h3><p>Короткие уроки, понятные схемы и тесты после каждой темы.</p></article><article><span>03</span><h3>Закрепите в полёте</h3><p>Для практических программ — занятия с инструктором в Павлодаре.</p></article><article><span>04</span><h3>Пройдите аттестацию</h3><p>По условиям программы. Для MID-M планируется независимый экзамен.</p></article></div><div class="learning-panel"><div class="learning-visual"><span class="visual-label">ВАШ КЛАСС — ТАМ, ГДЕ ВАМ УДОБНО</span><img src="assets/online-training-v1.png" alt="Онлайн-уроки на ноутбуке и смартфоне" loading="lazy"></div><div class="learning-copy"><div class="eyebrow">ТЕОРИЯ БЕЗ ПЕРЕГРУЗКИ</div><h2>Понимать, а не просто<br>запоминать.</h2><p>Планируем объяснять сложные темы через наглядные видео, анимации и ситуации из реальных полётов.</p><div class="curriculum"><details open><summary><span>01</span> Дрон и его возможности</summary><p>Конструкция, системы управления, аккумуляторы и ограничения оборудования.</p></details><details><summary><span>02</span> Безопасность и правила полётов</summary><p>Воздушное пространство, ответственность оператора и подготовка к безопасному вылету.</p></details><details><summary><span>03</span> Планирование и практика</summary><p>Погода, предполётный осмотр, маршрут, связь и действия в нештатных ситуациях.</p></details><details><summary><span>04</span> Проверка знаний</summary><p>Учебные тесты и итоговая проверка. Официальная экзаменационная база в прототипе не заявляется.</p></details></div><small class="muted">Предварительная структура. Материалы курса ещё готовятся.</small></div></div></div></section>
-<section id="practice" class="section container"><div class="practice-grid"><div><div class="eyebrow">ПРАКТИКА · ПАВЛОДАР</div><h2>Пульт в руках.<br>Уверенность в действиях.</h2><p class="section-intro">Онлайн-уроки дают основу. Практика помогает почувствовать управление и научиться принимать решения.</p><div class="practice-points"><div><span>01</span><p><strong>Подготовка к вылету</strong>Осмотр техники, рабочая зона и проверка условий.</p></div><div><span>02</span><p><strong>От простого к сложному</strong>Взлёт, зависание, манёвры и точная посадка.</p></div><div><span>03</span><p><strong>Разбор после полёта</strong>Обсуждение ошибок и следующих шагов с инструктором.</p></div></div><button class="button outline" data-plan="practice">Хочу учиться на практике <span>↗</span></button> <a class="button" href="simulator/index.html">Открыть FPV-симулятор</a></div><div class="practice-art"><img src="assets/practical-training-v1.png" alt="Иллюстрация занятия с инструктором на открытой площадке" loading="lazy"><span class="location-pill"><span class="status-dot"></span> Павлодар, Казахстан</span><small>Иллюстрация · не фотография учебной площадки</small></div></div>
-<div class="equipment-heading"><h3>Технологии, с которыми работает DQB</h3><p>Беспилотные системы Preneu из каталога компании.</p></div><div class="equipment-grid"><a class="equipment-card" href="https://dqb.kz/ru/product/kerme-250" target="_blank" rel="noopener noreferrer"><div class="equipment-photo"><img src="assets/kerme-250.jpeg" alt="Беспилотный самолёт Kerme 250" loading="lazy"></div><div class="equipment-info"><span class="eyebrow">PRENEU · VTOL</span><h3>Kerme 250 <span>↗</span></h3><p>Самолёт вертикального взлёта и посадки</p><span class="equipment-link">В каталоге DQB</span></div></a><a class="equipment-card" href="https://dqb.kz/ru/product/aibar-650" target="_blank" rel="noopener noreferrer"><div class="equipment-photo"><img src="assets/aibar-650.png" alt="Квадрокоптер Aibar 650" loading="lazy"></div><div class="equipment-info"><span class="eyebrow">PRENEU · MULTIROTOR</span><h3>Aibar 650 <span>↗</span></h3><p>Мультироторная беспилотная платформа</p><span class="equipment-link">В каталоге DQB</span></div></a></div><p class="disclaimer">Модели показаны для знакомства с техникой компании. Использование конкретной модели на занятиях уточняется. Подготовка на VTOL не включена автоматически в программу MID-M.</p></section>
-<section id="faq" class="section faq-section"><div class="container faq-grid"><div><div class="eyebrow">БЕЗ НЕЯСНОСТЕЙ</div><h2>Перед первым<br>шагом.</h2><p>Ответы на то, что важно знать<br>до выбора программы.</p><a class="text-button" href="https://wa.me/77774715555" target="_blank" rel="noopener noreferrer">Задать свой вопрос <span>↗</span></a></div><div class="faq-list"><details><summary>Можно ли начать, если у меня нет своего дрона?</summary><p>Да, для изучения теории свой дрон не требуется. Для практических занятий доступность учебной техники и условия её использования будут подтверждаться при записи.</p></details><details><summary>Чем отличаются EASY Онлайн и EASY Практика?</summary><p>Теоретическая часть одинаковая. В EASY Практика дополнительно запланировано 5 групповых занятий по пилотированию в Павлодаре.</p></details><details><summary>После курса можно летать где угодно?</summary><p>Нет. Подготовка оператора, учёт дрона и разрешения на конкретный полёт — разные вопросы. Нужно соблюдать действующие ограничения воздушного пространства и требования к вашему сценарию использования.</p></details><details><summary>Что такое ААК и какой статус у школы?</summary><p>ААК — АО «Авиационная администрация Казахстана». Образовательное направление DQB готовится к запуску. На этом прототипе не заявляется наличие одобрения ААК или право выдавать официальную квалификацию.</p></details><details><summary>Что означает сопровождение «Под ключ»?</summary><p>Это дополнительная помощь с учётом дрона, подготовкой заявок и разбором необходимых разрешений. Решения принимают уполномоченные органы. Опция не гарантирует одобрение и не включает государственные или сторонние сборы.</p></details><details><summary>Можно ли сейчас оплатить обучение?</summary><p>Нет. Это демонстрационный сайт: можно выбрать программу и посмотреть личный кабинет. Оплата, запись на занятия и доступ к учебным материалам пока не подключены.</p></details></div></div></section>
-<section id="contacts" class="section container"><div class="contact-banner"><div><div class="eyebrow">НАЧНИТЕ С РАЗГОВОРА</div><h2>Найдём ваш маршрут<br>в беспилотную авиацию.</h2><p>Обсудим задачи, формат обучения и подготовку команды.</p><a class="button yellow" href="https://wa.me/77774715555" target="_blank" rel="noopener noreferrer">Написать в WhatsApp <span>↗</span></a></div><div class="contact-details"><div><span class="contact-label">ПАВЛОДАР · ПРОИЗВОДСТВО DQB</span><a class="contact-phone" href="tel:+77779113377">+7 777 911 33 77</a><a href="mailto:info@dqb.kz">info@dqb.kz</a><p>Центральная промзона, строение 54</p></div><div><span class="contact-label">АСТАНА · ОФИС DQB</span><a class="contact-phone" href="tel:+77083523219">+7 708 352 32 19</a><a href="mailto:rz@dqb.kz">rz@dqb.kz</a><p>ул. Алматы, 7, БЦ Seven, офис 402</p></div></div></div></section>
-</main><footer class="footer container"><a class="brand" href="index.html"><img src="assets/dqb-logo.svg" alt="DQB Group" width="38" height="38"><span><strong>ACADEMY</strong><small>Учитесь. Практикуйтесь. Летайте.</small></span></a><p>Концепция образовательной платформы DQB.<br>Не является государственным сервисом.</p><a href="https://dqb.kz/ru" target="_blank" rel="noopener noreferrer">Основной сайт DQB ↗</a></footer>
-<dialog id="checkout" class="modal"><button class="close-modal" data-close aria-label="Закрыть">×</button><div class="eyebrow">ВАША ПРОГРАММА</div><h2 id="checkout-title">EASY Практика</h2><p class="modal-description" id="checkout-description"></p><div class="order-line"><span>Обучение</span><strong id="course-price"></strong></div><label class="addon-option"><input type="checkbox" id="addon"><span><strong>Добавить «Под ключ»</strong><small>Учёт дрона, подготовка заявок и консультация по разрешениям.</small><b>+12 500 ₸</b></span></label><p class="modal-note" id="mid-note" hidden>Для MID-M сначала уточним состав сопровождения, чтобы вы не платили дважды за уже включённую подготовку документов.</p><div class="order-total" aria-live="polite"><span>Предварительно</span><strong id="order-total"></strong></div><button class="button primary full" id="save-order">Продолжить в демо-кабинете <span>↗</span></button><p class="modal-note">Это демонстрация: без оплаты и отправки заявки. Выбор сохранится только в этом браузере.</p></dialog>
-<dialog id="quiz" class="modal"><button class="close-modal" data-close aria-label="Закрыть">×</button><div class="eyebrow">НАЙДЁМ ПОДХОДЯЩИЙ СТАРТ</div><h2>Для чего вам обучение?</h2><p class="modal-description">Подскажем формат. Требования к квалификации уточняются отдельно под ваши полёты.</p><div class="quiz-options"><button data-recommend="online"><span>01</span><strong>Разобраться в основах<small>Хочу начать с онлайн-теории</small></strong><b>↗</b></button><button data-recommend="practice"><span>02</span><strong>Научиться пилотировать<small>Хочу теорию и занятия в Павлодаре</small></strong><b>↗</b></button><button data-recommend="mid"><span>03</span><strong>Подготовиться к работе<small>Нужна программа MID-M</small></strong><b>↗</b></button><a href="mailto:info@dqb.kz?subject=Корпоративное%20обучение%20БАС"><span>04</span><strong>Обучить команду<small>Обсудить программу с DQB</small></strong><b>↗</b></a></div></dialog>
-<dialog id="turnkey-info" class="modal"><button class="close-modal" data-close aria-label="Закрыть">×</button><div class="eyebrow">ДОПОЛНИТЕЛЬНО · +12 500 ₸</div><h2>Сопровождение «Под ключ»</h2><p class="modal-description">Меньше неопределённости в документах — больше внимания обучению.</p><ul class="check-list"><li>Разберём ваш дрон и сценарий использования</li><li>Поможем подготовить документы для постановки на учёт</li><li>Подскажем, какие согласования нужны для полёта</li><li>Поможем с подготовкой соответствующих заявок</li></ul><p class="modal-note">Предварительный состав услуги. Не включает сборы третьих лиц и не гарантирует выдачу разрешения. Для MID-M состав проверяется отдельно, чтобы исключить дублирование.</p><button class="button primary full" id="turnkey-select">Перейти к программам <span>↓</span></button></dialog>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" as="image" href="assets/brand/flight-sky-mobile.webp" media="(max-width:640px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/dqb-media/img/hero-flight-wide-poster.jpg" media="(min-width:641px)" fetchpriority="high">
+<title>DQB Academy — школа FPV-пилотирования дронов в Павлодаре</title>
+<meta name="description" content="Курсы управления FPV-дронами в Павлодаре от DQB Group. Симулятор, полёты, настройка и ремонт. Техника наша, группы до 5 человек. Запись в WhatsApp.">
+<meta name="theme-color" content="#14171D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="DQB Academy — школа FPV-пилотирования дронов в Павлодаре">
+<meta property="og:description" content="Курсы управления FPV-дронами в Павлодаре от DQB Group. Симулятор, полёты, настройка и ремонт. Техника наша, группы до 5 человек. Запись в WhatsApp.">
+<meta property="og:image" content="https://academy.dqb.kz/assets/brand/og-workshop.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DQB Academy — школа FPV-пилотирования дронов в Павлодаре">
+<meta name="twitter:description" content="Курсы управления FPV-дронами в Павлодаре от DQB Group. Симулятор, полёты, настройка и ремонт. Техника наша, группы до 5 человек. Запись в WhatsApp.">
+<meta name="twitter:image" content="https://academy.dqb.kz/assets/brand/og-workshop.jpg">
+<link rel="canonical" href="https://academy.dqb.kz/">
+<meta property="og:url" content="https://academy.dqb.kz/">
+<link rel="icon" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" sizes="16x16" href="assets/brand/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/unbounded-cyrillic.woff2" crossorigin>
+<style>@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(assets/fonts/manrope-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(assets/fonts/manrope-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(assets/fonts/manrope-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(assets/fonts/manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(assets/fonts/unbounded-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(assets/fonts/unbounded-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(assets/fonts/unbounded-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(assets/fonts/unbounded-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+* { box-sizing: border-box }
+:root {
+  color-scheme: light;
+  --ink:#14171d; --panel:#1e232c; --paper:#f4f5f7; --muted:#5a6170;
+  --orange:#ff5b1f; --cyan:#22d3ee; --head:Unbounded,system-ui,sans-serif;
+  --bar:76px; scroll-padding-top:calc(var(--bar) + 12px);
+}
+html {scroll-behavior:smooth}
+body {margin:0;font: 500 1rem/1.55 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img {max-width:100%;height:auto;display:block}
+a {color:inherit;text-underline-offset:.23em}
+button {font:inherit;cursor:pointer}
+[hidden],dialog:not([open]) {display:none!important}
+:focus-visible {outline:3px solid #08768a;outline-offset:3px}
+.dark :focus-visible,.topbar :focus-visible,.hero :focus-visible,.footer :focus-visible,dialog :focus-visible {outline-color:var(--cyan)}
+.wrap {width:min(1200px,calc(100% - 80px));margin-inline:auto}
+.skip {position:fixed;top:8px;left:12px;transform:translateY(-160%);z-index:99;background:white;padding:12px}
+.skip:focus {transform:none}
+h1,h2,h3,p,figure,blockquote,ul,ol {margin:0}
+h1,h2,h3,.brand,.stats b {font-family:var(--head);font-weight:650;line-height:1.15}
+h2 {font-size:clamp(1.8rem,3.6vw,3.45rem);letter-spacing:-.052em;max-width:24ch;text-wrap:balance}
+h3 {font-size:clamp(1.09rem,1.65vw,1.55rem);line-height:1.32;letter-spacing:-.025em}
+p+p {margin-top:.75rem}
+.button {min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:12px 22px;border:1px solid transparent;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:800;line-height:1.25;background:var(--orange)}
+.button:hover {background:#ff783f}
+.outline {background:transparent;border-color:#ffffff9c;color:white}
+.outline:hover {background:#ffffff23}
+.topbar {position:fixed;inset:0 0 auto;z-index:8;color:white;transition:background .2s}
+.topbar.scrolled {background:#14171df7;box-shadow:0 1px #ffffff24}
+.navrow {display:flex;align-items:center;gap:20px;min-height:var(--bar);border-bottom:1px solid #ffffff40}
+.brand {display:inline-flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;font-size:1rem;letter-spacing:-.045em;min-height:48px}
+.brand img {width:40px;height:40px;object-fit:contain;filter:brightness(0) invert(1)}
+.brand b {color:var(--cyan);font-weight:650}
+nav {display:flex;align-items:center}
+.desktop-nav {margin-inline:auto;gap:clamp(10px,1.3vw,23px)}
+nav a,.phone {display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700}
+.desktop-nav a {font-size:.88rem;white-space:nowrap}
+nav a[aria-current],nav a:hover {text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--cyan)}
+.header-cta {padding-inline:17px;font-size:.9rem}
+.burger,.close {display:grid;place-content:center;width:48px;height:48px;border:1px solid #ffffff65;border-radius:50%;background:transparent;color:inherit}
+.burger {display:none;gap:6px;margin-left:auto}
+.burger span {width:20px;height:2px;background:currentColor}
+.close {font-size:27px}
+#mobile-menu {position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;z-index:10;border:0;padding:0;color:white;background:var(--ink)}
+.menu-inner {min-height:100%;display:flex;flex-direction:column;padding:16px 20px 28px}
+.menu-head,.player-head {display:flex;justify-content:space-between;align-items:center;gap:16px}
+.menu-inner nav {display:grid;gap:2px;margin:32px 0 auto}
+.menu-inner nav a {font-family:var(--head);font-size:1.32rem;border-bottom:1px solid #fff3;padding:10px 0}
+.menu-inner>.button {margin-top:24px}
+body:has(dialog[open]) {overflow:hidden}
+.hero {position:relative;isolation:isolate;overflow:hidden;background:#14171d;color:#fff;min-height:100svh}
+.hero-poster,.hero-poster img,#hero-film,.hero:after {position:absolute;inset:0;width:100%;height:100%}
+.hero-poster img,#hero-film {object-fit:cover;object-position:center}
+#hero-film:not([poster]) {visibility:hidden}
+.hero:after {content:"";background:linear-gradient(90deg,#101419d9 0%,#101419bf 45%,#10141980 72%,#10141940 100%),linear-gradient(0deg,#10141980,transparent 38%);z-index:1}
+.hero-inner {isolation:isolate;z-index:2;position:relative;min-height:100svh;display:flex;align-items:center;padding-block:calc(var(--bar) + 65px) 66px}
+.hero-copy {max-width:890px}
+.eyebrow,.kicker {font-weight:800;letter-spacing:.105em;text-transform:uppercase;font-size:.78rem;line-height:1.6}
+.eyebrow {display:flex;gap:12px;align-items:center;color:#aef6ff}
+.eyebrow i {display:inline-block;width:34px;height:2px;background:var(--cyan)}
+h1 {font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.052em;line-height:1.09;max-width:21ch;margin:.38em 0 .3em}
+h1 span {color:#fafbfc}
+.hero-lead {font-size:clamp(1rem,1.4vw,1.19rem);max-width:59ch;color:#f0f2f3}
+.actions,.foot-contact {display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:26px}
+.hero-price {font-size:.9rem; margin-top:14px;color:#e3e7eb}
+.hud {position:absolute;right:0;bottom:35px;display:flex;gap:18px;padding:8px 15px;border-inline:1px solid var(--cyan);font:600 .78rem/1.3 monospace;letter-spacing:.1em;color:#c4f5ff}
+.hud-rec {color:#ff8e63}
+@media(max-width:1024px){.desktop-nav,.header-cta{display:none}.burger{display:grid}.hero-copy{max-width:84%}}
+@media(max-width:640px){:root{--bar:66px}.wrap{width:calc(100% - 40px)}.hero-inner{min-height:100svh;padding-block:100px 50px;align-items:flex-end}.hero-copy{max-width:100%}h1{font-size:2.5rem;overflow-wrap:break-word}.hud{bottom:13px;font-size:.7rem}.hud span:not(:first-child){display:none}.hero:after{background:linear-gradient(0deg,#0f1218eb 0%,#0f1218c9 50%,#0f121875 100%),linear-gradient(180deg,#0f121875,transparent 30%)}}
+.band{content-visibility:auto;contain-intrinsic-size:auto 900px}.sticky-wa{display:none}
+</style>
+<link rel="preload" href="academy.css?v=20261201g" as="style" onload="this.rel='stylesheet'"><noscript><link rel="stylesheet" href="academy.css?v=20261201g"></noscript>
+<script defer src="site-config.js"></script>
+<script defer src="academy.js?v=20261201g"></script>
+</head><body id="top"><a class="skip" href="#main">Перейти к содержимому</a>
+<header class="topbar">
+<div class="wrap navrow"><a class="brand" href="#top" aria-label="DQB Academy — на главную"><img src="assets/dqb-logo.svg" width="42" height="42" alt=""><span>DQB <b>Academy</b></span></a>
+<nav class="desktop-nav" aria-label="Основное меню"><a href="#company">О компании</a><a href="#courses">Курсы</a><a href="#instructor">Инструктор</a><a href="#lessons">Занятия</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav><a class="button cta header-cta" data-cta="header" href="#contacts">Записаться в WhatsApp</a>
+<button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button></div></header>
+<dialog id="mobile-menu">
+<div class="menu-inner">
+<div class="menu-head"><a class="brand" href="#top" aria-label="DQB Academy — на главную"><img src="assets/dqb-logo.svg" width="42" height="42" alt=""><span>DQB <b>Academy</b></span></a><button class="close" type="button" data-dismiss aria-label="Закрыть меню">×</button></div>
+<nav aria-label="Мобильное меню"><a href="#company">О компании</a><a href="#courses">Курсы</a><a href="#instructor">Инструктор</a><a href="#lessons">Занятия</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav><a class="button cta " data-cta="header" href="#contacts">Записаться в WhatsApp</a></div></dialog>
+<main id="main" tabindex="-1">
+<section class="hero" id="hero" aria-labelledby="hero-title">
+<picture class="hero-poster" aria-hidden="true"><source media="(max-width:640px)" srcset="assets/brand/flight-sky-mobile.webp" type="image/webp"><source media="(max-width:640px)" srcset="assets/dqb-media/img/flight-sky.jpg"><img src="assets/dqb-media/img/hero-flight-wide-poster.jpg" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+<video id="hero-film" aria-hidden="true" tabindex="-1" autoplay muted loop playsinline></video>
+<script>
+  // Assign the matching poster before the video element's first paint.
+  document.querySelector('#hero-film').poster = matchMedia('(max-width:640px)').matches
+    ? 'assets/brand/flight-sky-mobile.webp' : 'assets/dqb-media/img/hero-flight-wide-poster.jpg';
+</script>
+<div class="wrap hero-inner">
+<div class="hero-copy" style="max-width:760px;text-shadow:0 2px 14px #0008">
+<p class="eyebrow"><i></i>Школа FPV-пилотирования в Павлодаре</p>
+<h1 id="hero-title">Научим управлять дронами <span>— от первого полёта до настройки и ремонта</span></h1>
+<p class="hero-lead">DQB Academy — школа компании DQB Group, у которой есть опыт сборки беспилотников вместе с корейским партнёром PRENEU. Вся техника наша: дроны, пульты, очки и симуляторы.</p>
+<div class="actions"><a class="button cta " data-cta="hero" href="#contacts">Записаться в WhatsApp</a><a class="button outline" href="#courses">Смотреть курсы</a></div>
+<p class="hero-price">Вводное занятие — <span data-price="intro"></span></p></div>
+<div class="hud" aria-hidden="true"><span class="hud-rec">● REC</span><span>ALT 012 m</span><span>BAT 16.4 V</span></div></div></section>
+<section class="trust" aria-label="Факты о школе">
+<ul class="wrap">
+<li>Совместный проект с PRENEU, Южная Корея</li>
+<li>Более 10 лет компании DQB на рынке</li>
+<li>Группы до 5 человек</li>
+<li>Своя техника не нужна</li></ul></section>
+<section id="company" class="band light">
+<div class="wrap">
+<p class="kicker">О компании</p>
+<h2>За школой — компания, которая работает с дронами всерьёз</h2>
+<p class="lead">DQB Group — павлодарская группа компаний. Мы работаем с техникой, участвуем в тендерах и развиваем направление беспилотников. Именно из этого опыта выросла DQB Academy.</p>
+<div class="split korea">
+<picture class="photo "><source srcset="assets/thumbs/korea-ceremony-480.webp 480w, assets/dqb-media/img/korea-ceremony.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/korea-ceremony.jpg" width="1920" height="1072" alt="Подписание соглашения с PRENEU в Южной Корее" loading="lazy" decoding="async"></picture><div>
+<h3>Партнёрство с Кореей</h3>
+<p>Мы подписали соглашение о совместном предприятии с PRENEU — южнокорейским производителем профессиональных дронов. Корейские партнёры обучали наших специалистов на своих производствах, а в Павлодаре мы запустили сборку беспилотников самолётного типа и квадрокоптеров.</p></div></div>
+<article class="seoul">
+<div class="seoul-layout"><div class="seoul-copy">
+<h3>Сеул, 2026</h3>
+<p>15 сентября 2026 года в Сеуле Главе государства Касым-Жомарту Токаеву представили совместные инвестиционные проекты Казахстана и Южной Кореи. Среди них — производство дронов: проект DQB Group и PRENEU был представлен на экспозиции.</p>
+<a href="https://www.akorda.kz/ru/glave-gosudarstva-predstavili-investicionnye-proekty-kazahstana-i-yuzhnoy-korei-1585719" target="_blank" rel="noopener noreferrer">Подробнее на сайте Акорды</a></div>
+<figure>
+<picture class="photo "><source srcset="assets/dqb-media/img/president-drones-expo.webp" type="image/webp"><img src="assets/dqb-media/img/president-drones-expo.jpg" width="880" height="670" alt="Осмотр экспозиции дронов в Сеуле 15 сентября 2026 года" loading="lazy" decoding="async"></picture><figcaption>Фото: akorda.kz</figcaption></figure>
+</div></article>
+<div class="gallery">
+<figure>
+<picture class="photo "><source srcset="assets/thumbs/production-vtol-480.webp 480w, assets/dqb-media/img/production-vtol.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/production-vtol.jpg" width="1920" height="1080" alt="Беспилотник самолётного типа" loading="lazy" decoding="async"></picture><figcaption>Беспилотник самолётного типа</figcaption></figure>
+<figure>
+<picture class="photo "><source srcset="assets/thumbs/production-quad-480.webp 480w, assets/dqb-media/img/production-quad.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/production-quad.jpg" width="1920" height="1080" alt="Промышленный квадрокоптер" loading="lazy" decoding="async"></picture><figcaption>Промышленный квадрокоптер</figcaption></figure>
+<figure>
+<picture class="photo "><source srcset="assets/thumbs/workshop-480.webp 480w, assets/dqb-media/img/workshop.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/workshop.jpg" width="1920" height="1080" alt="Наша мастерская в Павлодаре" loading="lazy" decoding="async"></picture><figcaption>Наша мастерская в Павлодаре</figcaption></figure></div>
+<ul class="stats">
+<li><b>10+</b> лет на рынке</li>
+<li><b>300+</b> выполненных контрактов</li>
+<li><b>11 000 м²</b> складов и производства</li></ul>
+<p class="class-partner"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5 9 5M5 10v9m4-9v9m6-9v9m4-9v9M3 21h18M2 9h20"/></svg></span> Социальный партнёр Колледжа информационных технологий Павлодара.</p>
+<h3>О нас пишут</h3>
+<ul class="press">
+<li><a href="https://forbes.kz/articles/novaya-vysota-kazahstan-i-koreya-zapuskayut-sovmestnoe-proizvodstvo-dronov-9972c7" target="_blank" rel="noopener noreferrer"><span class="press-source">Forbes Kazakhstan</span><span class="press-separator">·</span><span class="press-title">Новая высота: Казахстан и Корея запускают совместное производство дронов</span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://kazpravda.kz/n/v-pavlodare-nachnut-sobirat-drony/" target="_blank" rel="noopener noreferrer"><span class="press-source">Казахстанская правда</span><span class="press-separator">·</span><span class="press-title">В Павлодаре начнут собирать дроны</span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.inbusiness.kz/ru/news/v-kazahstane-zapuskayut-odno-iz-krupnejshih-proizvodstv-bespilotnikov" target="_blank" rel="noopener noreferrer"><span class="press-source">Inbusiness.kz</span><span class="press-separator">·</span><span class="press-title">В Казахстане запускают одно из крупнейших производств беспилотников</span><span class="press-arrow" aria-hidden="true">↗</span></a></li></ul><p class="company-site-button"><a class="button outline" href="https://www.dqb.kz/ru" target="_blank" rel="noopener noreferrer">Сайт DQB Group</a></p></div></section>
+
+<section id="director" class="band dark">
+<div class="wrap">
+<div class="split person director">
+<picture class="photo "><source srcset="assets/dqb-media/img/director-erzhan-auezov.webp" type="image/webp"><img src="assets/dqb-media/img/director-erzhan-auezov.jpg" width="447" height="447" alt="Ержан Ауэзов, руководитель DQB Group" loading="lazy" decoding="async"></picture><div>
+<p class="kicker">Руководитель DQB Group</p>
+<h2>Ержан Ауэзов</h2>
+<p>Под руководством Ержана Ауэзова компания договорилась о совместном предприятии с южнокорейским производителем дронов PRENEU и запустила в Павлодаре сборку беспилотников. Этот опыт лёг в основу DQB Academy: мы учим тому, в чём разбираемся сами.</p><blockquote>«Дроны уже не просто инструмент видеосъёмки».<cite>Forbes Kazakhstan</cite></blockquote><!-- TODO(DQB): биография и видеообращение после подтверждения. --></div></div></div></section>
+
+<section id="skills" class="band light">
+<div class="wrap">
+<div class="split"><div>
+<p class="kicker">Чему научим</p>
+<h2>Не просто летать, а понимать технику</h2>
+<ul class="skills">
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg><div>
+<h3>Пилотирование</h3>
+<p>От спокойного полёта до гоночной трассы с воротами.</p></div></li>
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M7 22h10m-5-4v4"/></svg><div>
+<h3>Симулятор</h3>
+<p>Отрабатываем манёвры без риска разбить дрон.</p></div></li>
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M9 3v6m7 0v6m-8 0v6"/></svg><div>
+<h3>Настройка</h3>
+<p>Прошивка и настройка полётного контроллера и связи.</p></div></li>
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 21 8-8a6 6 0 0 0 8-8l-4 4-3-3 4-4a6 6 0 0 0-8 8l-7 8z"/></svg><div>
+<h3>Сборка и ремонт</h3>
+<p>Пайка, замена деталей, разбор поломок.</p></div></li></ul></div>
+<picture class="photo tall"><source srcset="assets/thumbs/ivan-assembly-480.webp 480w, assets/dqb-media/img/ivan-assembly.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/ivan-assembly.jpg" width="1920" height="1072" alt="Иван настраивает дрон в мастерской" loading="lazy" decoding="async"></picture></div></div></section>
+
+<section id="courses" class="band dark">
+<div class="wrap">
+<h2>Курсы</h2>
+<p class="lead">Все курсы по программе нашего главного инструктора. Дроны, пульты, очки и симулятор даём мы.</p>
+<div class="cards">
+<article class="course ">
+<h3><span class="course-level">Пробное</span>Вводное занятие</h3>
+<p class="price"><span data-price="intro"></span></p>
+<p class="duration">1 час</p>
+<ul>
+<li>Полёт в симуляторе и короткий полёт на учебном дроне с инструктором</li>
+<li>Родитель может прийти и посмотреть класс</li></ul><a class="button cta " data-cta="course-intro" href="#contacts">Записаться на вводное</a></article>
+<article class="course featured"><span class="flag">С чего начать</span>
+<h3><span class="course-level">Уровень 1</span>«Основы»</h3>
+<p class="price"><span data-price="basics"></span> <small>за курс</small></p>
+<p class="duration">1 месяц, 8 занятий по 2 часа, 2 раза в неделю</p>
+<ul>
+<li>Уверенный полёт, трасса из 3–5 ворот, правила безопасности</li></ul><a class="button cta " data-cta="course-1" href="#contacts">Записаться на «Основы»</a></article>
+<article class="course ">
+<h3><span class="course-level">Уровень 2</span>«Профессиональная подготовка»</h3>
+<p class="price"><span data-price="monthly"></span> <small>в месяц</small></p>
+<p class="alternative">или <span data-price="full"></span> при оплате курса сразу</p>
+<p class="duration">4 месяца, 32 занятия по 2 часа</p>
+<ul>
+<li>Акро-пилотирование, гоночная трасса 8–10 ворот, настройка Betaflight и ELRS, пайка и ремонт</li></ul><a class="button cta " data-cta="course-2" href="#contacts">Записаться на уровень 2</a></article></div>
+<p class="swipe-hint" aria-hidden="true">Листайте вбок →</p><p class="note">Цены ориентировочные, точную стоимость уточняйте в WhatsApp</p></div></section>
+
+<section id="instructor" class="band light">
+<div class="wrap">
+<article class="split person instructor">
+<div class="instructor-photos">
+<picture class="photo "><source srcset="assets/thumbs/ivan-doronin-480.webp 480w, assets/dqb-media/img/ivan-doronin.webp 648w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/ivan-doronin.jpg" width="648" height="810" alt="Иван Доронин в FPV-очках" loading="lazy" decoding="async"></picture>
+<picture class="photo "><source srcset="assets/thumbs/ivan-portrait-480.webp 480w, assets/dqb-media/img/ivan-portrait.webp 604w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/ivan-portrait.jpg" width="604" height="1080" alt="Иван с пультом управления" loading="lazy" decoding="async"></picture>
+<picture class="photo "><source srcset="assets/thumbs/ivan-ground-station-480.webp 480w, assets/dqb-media/img/ivan-ground-station.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/ivan-ground-station.jpg" width="1920" height="1072" alt="Иван работает с наземной станцией управления" loading="lazy" decoding="async"></picture></div><div>
+<p class="kicker">Главный инструктор DQB Academy</p>
+<h2>Иван Доронин</h2>
+<p class="lead">Иван написал программу обучения DQB Academy и сам ведёт занятия. Он летает так, как в наших роликах, и учит этому с нуля.</p>
+<ul class="achievements">
+<li>3 место на республиканском чемпионате WorldSkills Kazakhstan</li>
+<li>Участник соревнований по дрон-рейсингу AITU KazRoboDrone</li>
+<li>Участник чемпионата DostiSkills</li>
+<li>Обучение и стажировка в Южной Корее</li></ul><!-- TODO(DQB): уточнить компетенцию и год WorldSkills, точное написание DostiSkills --></div></article></div></section>
+
+<section id="lessons" class="band dark">
+<div class="wrap">
+<h2>Как проходят занятия</h2><ol class="timeline">
+<li><strong>Пишете в WhatsApp.</strong> Подбираем удобное время.</li>
+<li><strong>Вводное занятие.</strong> Ребёнок пробует симулятор и учебный дрон, вы смотрите класс.</li>
+<li><strong>Обучение в группе.</strong> До 5 человек, 2 занятия в неделю по 2 часа.</li>
+<li><strong>Своя техника не нужна.</strong> Всё выдаём на занятии.</li></ol>
+<div class="split">
+<div>
+<div class="schedule-card"><h3>Расписание</h3><div class="time-slots"><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span></div><p class="schedule-days">Пн/Чт · Вт/Пт · Ср/Сб</p><p class="schedule-note">Занятия днём, слоты по 2 часа. После 14:00 — удобное время для школьников.</p><p class="schedule-address"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>г. Павлодар, ул. Каирбаева, 72<br><a href="https://2gis.kz/pavlodar/search/Каирбаева%2072" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС</a></span></p><a class="button cta" data-cta="schedule" href="#contacts">Записаться в WhatsApp</a></div>
+<h3 class="safety-title">Безопасность</h3>
+<ul class="checks">
+<li>Летаем в помещении на лёгких учебных дронах с защитой пропеллеров</li>
+<li>Зона полётов ограждена</li>
+<li>Зарядка аккумуляторов в огнеупорных мешках, в классе есть огнетушитель</li>
+<li>Пайка и зарядка только под присмотром инструктора</li></ul></div>
+<picture class="photo lesson-photo"><source srcset="assets/thumbs/ivan-workshop-480.webp 480w, assets/dqb-media/img/ivan-workshop.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/ivan-workshop.jpg" width="1920" height="1072" alt="Иван в мастерской за рабочим столом с дроном" loading="lazy" decoding="async"></picture></div><!-- TODO(DQB): фото класса и учебных минивупов после получения. --></div></section>
+
+<section id="videos" class="band light">
+<div class="wrap">
+<h2>Посмотрите, как это выглядит</h2>
+<div class="cards media-grid"><button type="button" class="media-card" data-media="intro" aria-haspopup="dialog">
+<picture class="photo "><source srcset="assets/thumbs/workshop-480.webp 480w, assets/dqb-media/img/workshop.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="assets/dqb-media/img/workshop.jpg" width="1920" height="1080" alt="Мастерская DQB" loading="lazy" decoding="async"></picture><span>Смотреть вводный урок<i aria-hidden="true">▷</i></span></button><button type="button" class="media-card" data-media="video" data-video="assets/dqb-media/video/clip-workshop.mp4" data-poster="assets/dqb-media/img/clip-workshop-poster.jpg" aria-haspopup="dialog"><picture class="photo "><source srcset="assets/dqb-media/img/clip-workshop-poster.webp" type="image/webp"><img src="assets/dqb-media/img/clip-workshop-poster.jpg" width="1280" height="714" alt="Иван собирает и настраивает дрон в мастерской" loading="lazy" decoding="async"></picture><span>Как мы работаем с техникой<i aria-hidden="true">▷</i></span></button><button type="button" class="media-card" data-media="video" data-video="assets/dqb-media/video/clip-flight.mp4" data-poster="assets/dqb-media/img/clip-flight-poster.jpg" data-vertical aria-haspopup="dialog"><picture class="photo "><source srcset="assets/dqb-media/img/clip-flight-poster.webp" type="image/webp"><img src="assets/dqb-media/img/clip-flight-poster.jpg" width="720" height="1284" alt="Дрон DQB в полёте" loading="lazy" decoding="async"></picture><span>Полёт<i aria-hidden="true">▷</i></span></button></div>
+</div></section>
+
+<section id="faq" class="band dark">
+<div class="wrap">
+<div class="faq-layout">
+<div class="faq-aside"><h2>Вопросы родителей</h2><p>Не нашли ответ? Напишите нам в WhatsApp.</p><a class="button cta" data-cta="faq" href="#contacts">Написать в WhatsApp</a></div><div>
+<details><summary>Нужно ли покупать дрон или пульт?</summary>
+<p>Нет. Дроны, пульты, FPV-очки и симуляторы даём мы.</p></details>
+<details><summary>Это безопасно?</summary>
+<p>Да. Летаем в помещении на лёгких дронах с защитой пропеллеров, зона полётов ограждена, зарядка и пайка — под присмотром инструктора.</p></details>
+<details><summary>Сколько человек в группе?</summary>
+<p>До 5. Так инструктор успевает уделить внимание каждому.</p></details>
+<details><summary>Что если ребёнку не понравится?</summary>
+<p>Начните с вводного занятия за <span data-price="intro"></span> — станет понятно, интересно ли ему.</p></details>
+<details><summary>Как часто занятия?</summary>
+<p>2 раза в неделю по 2 часа. Время подбираем вместе.</p></details>
+<details><summary>Можно ли родителю присутствовать?</summary>
+<p>На вводном занятии — да, приходите посмотреть класс.</p></details>
+<details><summary>Как записаться?</summary>
+<p>Напишите нам в WhatsApp — ответим и подберём время.</p></details></div></div><!-- TODO(DQB): условия оплаты и пропусков после подтверждения. --></div></section>
+
+<section id="contacts" class="band gradient">
+<div class="wrap">
+<div class="contact-copy">
+<h2>Первый полёт — на вводном занятии</h2>
+<p>Напишите нам в WhatsApp, и мы подберём удобное время.</p>
+<div class="actions"><a class="button cta " data-cta="final" href="#contacts">Записаться в WhatsApp</a></div></div>
+<div class="contact-card"><h3>Контакты</h3><a class="phone" data-phone></a><p class="contact-address"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>г. Павлодар, ул. Каирбаева, 72<a href="https://2gis.kz/pavlodar/search/Каирбаева%2072" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС</a></span></p></div>
+<div class="socials" hidden></div></div></section>
+
+</main>
+<footer class="footer">
+<div class="wrap footer-grid"><div class="footer-brand"><a class="brand" href="#top" aria-label="DQB Academy — на главную"><img src="assets/dqb-logo.svg" width="42" height="42" alt=""><span>DQB <b>Academy</b></span></a>
+<p>DQB Academy — школа FPV-пилотирования DQB Group, Павлодар</p><small>© 2026 DQB Group</small></div>
+<nav aria-label="Меню подвала"><a href="#company">О компании</a><a href="#courses">Курсы</a><a href="#instructor">Инструктор</a><a href="#lessons">Занятия</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+<div class="footer-contacts"><a class="phone" data-phone></a><a class="button cta " data-cta="footer" href="#contacts">WhatsApp</a><p class="footer-address"><span class="footer-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>г. Павлодар, ул. Каирбаева, 72</p><a class="map-link" href="https://2gis.kz/pavlodar/search/Каирбаева%2072" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС</a></div>
+<a class="footer-company" href="https://www.dqb.kz/ru" target="_blank" rel="noopener noreferrer">Сайт DQB Group <span aria-hidden="true">↗</span></a></div><!-- TODO(DQB): реквизиты после подтверждения. --></footer>
+<a class="button cta sticky-wa" data-cta="sticky" href="#contacts">Записаться в WhatsApp</a>
+<dialog id="player">
+<div class="player-head">
+<h2 id="player-title"></h2><button type="button" class="close" data-dismiss aria-label="Закрыть материал">×</button></div>
+<div id="player-body"></div></dialog>
 </body></html>

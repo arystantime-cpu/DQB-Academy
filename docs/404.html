@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/fonts/fonts.css"><link rel="icon" href="/assets/brand/favicon-32.png"><title>Страница не найдена — DQB Academy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14171d;color:#fff;font:1.1rem/1.5 Manrope,system-ui,sans-serif;min-height:100svh;display:grid;place-items:center;padding:24px}main{width:min(660px,100%)}small{color:#22d3ee;font-weight:700;letter-spacing:.1em}h1{font-family:Unbounded,system-ui,sans-serif;font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.1;margin:.4em 0}nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}a{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:1px solid #fff8;border-radius:99px;color:#fff;text-decoration:none}a[data-cta]{background:#ff5b1f;color:#14171d;border-color:transparent;font-weight:700}a:focus-visible{outline:3px solid #22d3ee;outline-offset:4px}
+</style></head>
+<body><main><small>DQB Academy · 404</small><h1>Страница не найдена</h1><nav><a href="/" id="home">На главную</a><a data-cta="general" id="contact" href="/#contacts">Записаться в WhatsApp</a></nav></main>
+<script src="/site-config.js"></script><script>
+if (window.DQB) {
+  const contact = document.querySelector('#contact');
+  contact.href = 'https://wa.me/' + DQB.phone + '?text=' + encodeURIComponent(DQB.messages.general);
+  if (!matchMedia('(max-width:640px)').matches) contact.target = '_blank';
+  contact.rel = 'noopener noreferrer';
+
+}
+</script></body></html>
+

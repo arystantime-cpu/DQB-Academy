@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /webfpv/
+Sitemap: https://academy.dqb.kz/sitemap.xml
