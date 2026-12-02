@@ -7,7 +7,7 @@ window.DQB = {
   phone: '77071025042',
   phoneLabel: '+7 707 102 5042',
   socials: { Instagram: '#', TikTok: '#' },
-  prices: { intro: 2500, basics: 40000, monthly: 35000, full: 120000 },
+  prices: { intro: 2500, basics: 30000, monthly: 35000, full: 120000 },
   locale: 'ru',
   messages: {
     general: 'Здравствуйте! Хочу записаться в DQB Academy.',
