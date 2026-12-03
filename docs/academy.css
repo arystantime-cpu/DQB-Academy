@@ -442,3 +442,12 @@ details p {padding:0 26px 18px 0}
 .gradient .cta:before,.schedule-card>.button.cta:before,.foot-contact .cta:before {background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAuOCAxMS41YTguOCA4LjggMCAwIDEtMTMgNy43TDMgMjAuNWwxLjMtNC42YTguOCA4LjggMCAxIDEgMTYuNS00LjRaIi8+PHBhdGggZD0iTTguMSA3LjJjLjUtLjQgMSAuMSAxLjMuOGwuNyAxLjVjLjIuNC0uMS44LS43IDEuMy44IDEuNSAxLjggMi41IDMuNSAzLjMuNS0uNS45LTEuMiAxLjMtMS4xbDIgMWMuNS4zLjQuOSAwIDEuNS0uNS44LTEuNCAxLjEtMi40LjktMy4zLS44LTYuNy00LTctNy4xLS4xLTEgLjUtMS44IDEuMy0yLjFaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9Im5vbmUiLz48L3N2Zz4=")}
 .button.cta {align-items:center;justify-content:center;line-height:1.2}
 .header-cta {white-space:nowrap;padding-inline:20px}
+/* Social links (round 8) */
+.socials {display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.socials[hidden] {display:none}
+.socials .social-link {display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:8px 16px;border-radius:999px;border:1px solid currentColor;font-weight:700;text-decoration:none;color:inherit}
+.socials .social-link svg {width:20px;height:20px;flex:none}
+.contact-card .socials .social-link {color:#14171d;border-color:#14171d33;background:#fff}
+.contact-card .socials .social-link:hover {border-color:#14171d}
+.footer .socials .social-link {color:#fff;border-color:#ffffff40}
+.footer .socials .social-link:hover {border-color:var(--cyan,#22d3ee);color:var(--cyan,#22d3ee)}

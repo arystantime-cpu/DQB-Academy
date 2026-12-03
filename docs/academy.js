@@ -28,13 +28,19 @@ document.querySelectorAll('[data-phone]').forEach(link => {
   link.href = 'tel:+' + config.phone;
 });
 const socialLinks = Object.entries(config.socials).filter(([,url]) => url && url !== '#');
+const socialIcons = {
+  Instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  TikTok: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.7-.3-3.9-1.1v6.1c0 3.6-2.5 6.1-6 6.1-3.3 0-5.9-2.6-5.9-5.8 0-3.5 3-6.2 6.7-5.7v3.2c-1.7-.4-3.4.7-3.4 2.5 0 1.5 1.2 2.6 2.7 2.6 1.6 0 2.7-1.1 2.7-3.1V3h3.2Z"/></svg>'
+};
 document.querySelectorAll('.socials').forEach(group => {
   for (const [name, url] of socialLinks) {
     const a = document.createElement('a');
     a.href = url;
-    a.textContent = name;
+    a.className = 'social-link';
+    a.innerHTML = (socialIcons[name] || '') + '<span>' + name + '</span>';
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', name + ' DQB Academy (откроется в новой вкладке)');
     group.append(a);
   }
   group.hidden = !socialLinks.length;

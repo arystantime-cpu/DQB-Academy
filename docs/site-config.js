@@ -1,12 +1,12 @@
 'use strict';
 
-// TODO(DQB): подтвердить соцсети и итоговые цены.
+// TODO(DQB): подтвердить итоговые цены.
 // TODO(DQB): добавить казахский перевод, когда будет готов.
 window.DQB = {
   baseUrl: 'https://academy.dqb.kz',
   phone: '77071025042',
   phoneLabel: '+7 707 102 5042',
-  socials: { Instagram: '#', TikTok: '#' },
+  socials: { Instagram: 'https://www.instagram.com/dqb_academy/', TikTok: 'https://www.tiktok.com/@dqb.academy' },
   prices: { intro: 2500, basics: 30000, monthly: 35000, full: 120000 },
   locale: 'ru',
   messages: {
