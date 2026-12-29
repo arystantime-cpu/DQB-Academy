@@ -1,0 +1,1117 @@
+{% verbatim %}
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" as="image" href="/storage/app/media/academy/flight-sky-mobile.webp" media="(max-width:640px)" fetchpriority="high">
+<link rel="preload" as="image" href="/storage/app/media/academy/hero-flight-wide-poster.jpg" media="(min-width:641px)" fetchpriority="high">
+<title>DQB Academy — школа FPV-пилотирования дронов в Павлодаре</title>
+<meta name="description" content="Курсы управления FPV-дронами в Павлодаре от DQB Group. Симулятор, полёты, настройка и ремонт. Техника наша, группы до 5 человек. Запись в WhatsApp.">
+<meta name="theme-color" content="#14171D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="DQB Academy — школа FPV-пилотирования дронов в Павлодаре">
+<meta property="og:description" content="Курсы управления FPV-дронами в Павлодаре от DQB Group. Симулятор, полёты, настройка и ремонт. Техника наша, группы до 5 человек. Запись в WhatsApp.">
+<meta property="og:image" content="https://www.dqb.kz/academy/storage/app/media/academy/og-workshop.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DQB Academy — школа FPV-пилотирования дронов в Павлодаре">
+<meta name="twitter:description" content="Курсы управления FPV-дронами в Павлодаре от DQB Group. Симулятор, полёты, настройка и ремонт. Техника наша, группы до 5 человек. Запись в WhatsApp.">
+<meta name="twitter:image" content="https://www.dqb.kz/academy/storage/app/media/academy/og-workshop.jpg">
+<link rel="canonical" href="https://www.dqb.kz/academy">
+<meta property="og:url" content="https://www.dqb.kz/academy">
+<link rel="icon" sizes="32x32" href="/storage/app/media/academy/favicon-32.png">
+<link rel="icon" sizes="16x16" href="/storage/app/media/academy/favicon-16.png">
+<link rel="apple-touch-icon" href="/storage/app/media/academy/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/storage/app/media/academy/unbounded-cyrillic.woff2" crossorigin>
+<style>@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/storage/app/media/academy/manrope-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/storage/app/media/academy/manrope-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/storage/app/media/academy/manrope-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(/storage/app/media/academy/manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(/storage/app/media/academy/unbounded-cyrillic-ext.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(/storage/app/media/academy/unbounded-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(/storage/app/media/academy/unbounded-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url(/storage/app/media/academy/unbounded-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+* { box-sizing: border-box }
+:root {
+  color-scheme: light;
+  --ink:#14171d; --panel:#1e232c; --paper:#f4f5f7; --muted:#5a6170;
+  --orange:#ff5b1f; --cyan:#22d3ee; --head:Unbounded,system-ui,sans-serif;
+  --bar:76px; scroll-padding-top:calc(var(--bar) + 12px);
+}
+html {scroll-behavior:smooth}
+body {margin:0;font: 500 1rem/1.55 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img {max-width:100%;height:auto;display:block}
+a {color:inherit;text-underline-offset:.23em}
+button {font:inherit;cursor:pointer}
+[hidden],dialog:not([open]) {display:none!important}
+:focus-visible {outline:3px solid #08768a;outline-offset:3px}
+.dark :focus-visible,.topbar :focus-visible,.hero :focus-visible,.footer :focus-visible,dialog :focus-visible {outline-color:var(--cyan)}
+.wrap {width:min(1200px,calc(100% - 80px));margin-inline:auto}
+.skip {position:fixed;top:8px;left:12px;transform:translateY(-160%);z-index:99;background:white;padding:12px}
+.skip:focus {transform:none}
+h1,h2,h3,p,figure,blockquote,ul,ol {margin:0}
+h1,h2,h3,.brand,.stats b {font-family:var(--head);font-weight:650;line-height:1.15}
+h2 {font-size:clamp(1.8rem,3.6vw,3.45rem);letter-spacing:-.052em;max-width:24ch;text-wrap:balance}
+h3 {font-size:clamp(1.09rem,1.65vw,1.55rem);line-height:1.32;letter-spacing:-.025em}
+p+p {margin-top:.75rem}
+.button {min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:12px 22px;border:1px solid transparent;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:800;line-height:1.25;background:var(--orange)}
+.button:hover {background:#ff783f}
+.outline {background:transparent;border-color:#ffffff9c;color:white}
+.outline:hover {background:#ffffff23}
+.topbar {position:fixed;inset:0 0 auto;z-index:8;color:white;transition:background .2s}
+.topbar.scrolled {background:#14171df7;box-shadow:0 1px #ffffff24}
+.navrow {display:flex;align-items:center;gap:20px;min-height:var(--bar);border-bottom:1px solid #ffffff40}
+.brand {display:inline-flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;font-size:1rem;letter-spacing:-.045em;min-height:48px}
+.brand img {width:40px;height:40px;object-fit:contain;filter:brightness(0) invert(1)}
+.brand b {color:var(--cyan);font-weight:650}
+nav {display:flex;align-items:center}
+.desktop-nav {margin-inline:auto;gap:clamp(10px,1.3vw,23px)}
+nav a,.phone {display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700}
+.desktop-nav a {font-size:.88rem;white-space:nowrap}
+nav a[aria-current],nav a:hover {text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--cyan)}
+.header-cta {padding-inline:17px;font-size:.9rem}
+.burger,.close {display:grid;place-content:center;width:48px;height:48px;border:1px solid #ffffff65;border-radius:50%;background:transparent;color:inherit}
+.burger {display:none;gap:6px;margin-left:auto}
+.burger span {width:20px;height:2px;background:currentColor}
+.close {font-size:27px}
+#mobile-menu {position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;z-index:10;border:0;padding:0;color:white;background:var(--ink)}
+.menu-inner {min-height:100%;display:flex;flex-direction:column;padding:16px 20px 28px}
+.menu-head,.player-head {display:flex;justify-content:space-between;align-items:center;gap:16px}
+.menu-inner nav {display:grid;gap:2px;margin:32px 0 auto}
+.menu-inner nav a {font-family:var(--head);font-size:1.32rem;border-bottom:1px solid #fff3;padding:10px 0}
+.menu-inner>.button {margin-top:24px}
+body:has(dialog[open]) {overflow:hidden}
+.hero {position:relative;isolation:isolate;overflow:hidden;background:#14171d;color:#fff;min-height:100svh}
+.hero-poster,.hero-poster img,#hero-film,.hero:after {position:absolute;inset:0;width:100%;height:100%}
+.hero-poster img,#hero-film {object-fit:cover;object-position:center}
+#hero-film:not([poster]) {visibility:hidden}
+.hero:after {content:"";background:linear-gradient(90deg,#101419d9 0%,#101419bf 45%,#10141980 72%,#10141940 100%),linear-gradient(0deg,#10141980,transparent 38%);z-index:1}
+.hero-inner {isolation:isolate;z-index:2;position:relative;min-height:100svh;display:flex;align-items:center;padding-block:calc(var(--bar) + 65px) 66px}
+.hero-copy {max-width:890px}
+.eyebrow,.kicker {font-weight:800;letter-spacing:.105em;text-transform:uppercase;font-size:.78rem;line-height:1.6}
+.eyebrow {display:flex;gap:12px;align-items:center;color:#aef6ff}
+.eyebrow i {display:inline-block;width:34px;height:2px;background:var(--cyan)}
+h1 {font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.052em;line-height:1.09;max-width:21ch;margin:.38em 0 .3em}
+h1 span {color:#fafbfc}
+.hero-lead {font-size:clamp(1rem,1.4vw,1.19rem);max-width:59ch;color:#f0f2f3}
+.actions,.foot-contact {display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:26px}
+.hero-price {font-size:.9rem; margin-top:14px;color:#e3e7eb}
+.hud {position:absolute;right:0;bottom:35px;display:flex;gap:18px;padding:8px 15px;border-inline:1px solid var(--cyan);font:600 .78rem/1.3 monospace;letter-spacing:.1em;color:#c4f5ff}
+.hud-rec {color:#ff8e63}
+@media(max-width:1024px){.desktop-nav,.header-cta{display:none}.burger{display:grid}.hero-copy{max-width:84%}}
+@media(max-width:640px){:root{--bar:66px}.wrap{width:calc(100% - 40px)}.hero-inner{min-height:100svh;padding-block:100px 50px;align-items:flex-end}.hero-copy{max-width:100%}h1{font-size:2.5rem;overflow-wrap:break-word}.hud{bottom:13px;font-size:.7rem}.hud span:not(:first-child){display:none}.hero:after{background:linear-gradient(0deg,#0f1218eb 0%,#0f1218c9 50%,#0f121875 100%),linear-gradient(180deg,#0f121875,transparent 30%)}}
+.band{content-visibility:auto;contain-intrinsic-size:auto 900px}.sticky-wa{display:none}
+</style>
+<style>
+.trust {background:var(--ink);color:white;border-top:1px solid #ffffff33}
+.trust ul,.stats,.timeline {list-style:none;padding:0;display:grid}
+.trust ul {grid-template-columns:repeat(4,1fr);gap:20px;padding-block:26px}
+.trust li {border-left:2px solid var(--cyan);padding-left:15px;font-weight:700}
+.band {padding:clamp(56px,7vw,106px) 0}
+.light {background:var(--paper)}
+.dark,.footer {background:var(--ink);color:white}
+.dark p,.dark li {color:#d8dee6}
+.light .kicker {color:#006577}
+.kicker {color:var(--cyan);margin-bottom:14px}
+.dark .kicker {color:var(--cyan)}
+.lead {margin-top:18px;font-size:clamp(1rem,1.6vw,1.22rem);max-width:70ch}
+.split {display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
+.split>* {min-width:0}
+.split h2+p,.split h3+p,.split .placeholder+h3 {margin-top:20px}
+.photo {display:block;overflow:hidden;border-radius:15px}
+.photo img {width:100%;height:100%;object-fit:cover}
+.korea,.cards,.gallery,.timeline {margin-top:36px}
+.korea .photo {aspect-ratio:1.48}
+.korea h3 {font-size:clamp(1.4rem,2.6vw,2.4rem)}
+.gallery,.cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery .photo {aspect-ratio:1.58}
+figcaption {font-size:.94rem;font-weight:700;margin-top:10px}
+.stats {margin:38px 0 24px;border-block:1px solid #ced2d8;grid-template-columns:repeat(3,1fr);padding-block:25px;gap:12px}
+.stats b {display:block;font-size:clamp(1.7rem,3.3vw,3.2rem);letter-spacing:-.05em}
+.placeholder {display:table;max-width:100%;border:1px dashed currentColor;border-radius:8px;padding:8px 13px;font-size:.91rem;color:#4a5060;margin-block:20px}
+.dark .placeholder {color:#bdc3ce}
+.press {list-style:none;margin-top:10px;padding:0}
+.company-brand {display:flex;align-items:center;gap:12px}
+.seoul {margin-block:44px;padding-block:30px;border-block:1px solid #cbd0d4}
+.seoul>p {margin-top:12px;max-width:77ch}
+.expo {display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-block:22px 12px}
+.expo .photo {overflow:visible;border-radius:0}
+.expo .photo img {height:auto;object-fit:contain}
+.expo figcaption {color:#515865;font-size:.875rem}
+.schedule-card {margin-top:20px;padding:clamp(20px,3vw,30px);border:1px solid var(--orange);border-radius:16px;background:linear-gradient(140deg,#232832,#171a21);color:#fff}
+.schedule-card h3 {color:#fff}
+.time-slots {display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.time-slots span {display:inline-flex;min-height:48px;align-items:center;padding:8px 13px;border:1px solid #ff8656;border-radius:999px;background:#14171d;color:#fff;font:700 clamp(1rem,2vw,1.3rem)/1 Manrope,sans-serif}
+.schedule-days {margin-top:16px;color:#fff;font-weight:800}
+.schedule-note {margin-top:5px;color:#d8dee6}
+.schedule-address,.contact-address {display:flex;gap:12px;align-items:flex-start;font-weight:800}
+.schedule-address {margin:20px 0;color:#fff}
+.schedule-address>span:first-child,.contact-address>span:first-child {color:#ff8656;font-size:1.55rem;line-height:1}
+.schedule-address a,.contact-address a {display:inline-flex;min-height:44px;align-items:center;color:#fff;text-decoration:underline;text-underline-offset:3px}
+.schedule-card>.button {width:100%;margin-top:5px}
+.contact-address {margin-top:24px;font-size:clamp(1.05rem,2vw,1.35rem)}
+.contact-address a {color:var(--ink);margin-top:4px}
+.instructor-photos {display:grid;grid-template-columns:1.8fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.instructor-photos .photo:first-child {grid-row:span 2}
+.instructor-photos img {object-position:center}
+.achievements {padding:0;list-style:none;margin-top:24px}
+.achievements li,.checks li {position:relative;padding-left:28px;margin-block:9px}
+.achievements li:before,.checks li:before {content:"✓";position:absolute;left:0;top:0;font-weight:800;color:#007084}
+.checks li:before {color:var(--cyan)}
+.checks {list-style:none;padding-left:0}
+.socials a {display:inline-flex;min-height:44px;align-items:center;margin-right:12px}
+.cta:before {content:"";width:18px;height:18px;margin-right:8px;flex:none;background:currentColor;mask:url('/storage/app/media/academy/whatsapp.svg') center/contain no-repeat}
+.schedule-card {margin-top:20px;padding:clamp(20px,3vw,30px);border:1px solid var(--orange);border-radius:16px;background:linear-gradient(140deg,#232832,#171a21);color:#fff}
+.schedule-card h3 {color:#fff}
+.time-slots {display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.time-slots span {display:inline-flex;min-height:48px;align-items:center;padding:8px 13px;border:1px solid #ff8656;border-radius:999px;background:#14171d;color:#fff;font:700 clamp(1rem,2vw,1.3rem)/1 Manrope,sans-serif}
+.schedule-days {margin-top:16px;color:#fff;font-weight:800}
+.schedule-note {margin-top:5px;color:#d8dee6}
+.schedule-address,.contact-address {display:flex;gap:12px;align-items:flex-start;font-weight:800}
+.schedule-address {margin:20px 0;color:#fff}
+.schedule-address>span:first-child,.contact-address>span:first-child {color:#ff8656;font-size:1.55rem;line-height:1}
+.schedule-address a,.contact-address a {display:inline-flex;min-height:44px;align-items:center;color:#fff;text-decoration:underline;text-underline-offset:3px}
+.schedule-card>.button {width:100%;margin-top:5px}
+.contact-address {margin-top:24px;font-size:clamp(1.05rem,2vw,1.35rem)}
+.contact-address a {color:var(--ink);margin-top:4px}
+@media(max-width:640px){.expo{grid-template-columns:1fr}}
+.press a,.credits a {padding-block:8px;display:inline-block}
+.director {grid-template-columns:minmax(200px,360px) 1fr}
+.director .photo {width:min(360px,100%);aspect-ratio:1}
+blockquote {border-left:3px solid var(--cyan);padding-left:18px;margin-top:26px;font-size:1.25rem}
+cite {display:block;color:#bec5ce;font:normal .9rem/1.6 Manrope,sans-serif;margin-top:8px}
+.skills {list-style:none;padding:0;margin-top:20px}
+.skills li {display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #cbd0d4}
+.skills p {margin-top:3px}
+.line-icon {width:25px;height:25px;flex:none;color:#00778a}
+.tall {height:clamp(370px,42vw,580px)}
+.course {position:relative;display:flex;flex-direction:column;align-items:start;gap:16px;border-radius:16px;background:var(--panel);border:1px solid #414752;padding:30px 25px}
+.course.featured {border:2px solid var(--orange);padding:29px 24px}
+.flag {position:absolute;top:-16px;border-radius:99px;padding:3px 14px;font-weight:800;color:var(--ink);background:var(--orange)}
+.course h3 {font-size:clamp(1.03rem,1.65vw,1.4rem)}
+.course .price {font-family:var(--head);font-weight:650;font-size:clamp(1.55rem,2.5vw,2.3rem);color:#ff8656;letter-spacing:-.03em}
+.price small {font:700 .92rem Manrope,sans-serif;white-space:nowrap;letter-spacing:0}
+.course p,.course ul {margin:0}
+.course ul,.checks {padding-left:1.2em}
+.course .button {margin-top:auto}
+.note {color:#adb3bf;margin-top:23px;font-size:.94rem}
+.portraits {position:relative;padding:0 18% 8% 0}
+.portraits picture:first-child {aspect-ratio:4/5}
+.portraits picture:last-child {position:absolute;bottom:0;right:0;width:44%;aspect-ratio:1.35;border:4px solid var(--paper)}
+.timeline {grid-template-columns:repeat(4,1fr);gap:22px;margin-bottom:44px;counter-reset:step}
+.timeline li {position:relative;border-top:1px solid #58646d;padding-top:15px}
+.timeline li:before {content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;background:var(--cyan);border-radius:50%}
+.timeline strong {display:block;color:white}
+.checks {margin-top:12px}
+.checks li {margin-top:5px}
+.checks li::marker {color:var(--cyan)}
+.media-card {border:1px solid #cbd0d4;padding:0;background:#fff;color:var(--ink);border-radius:15px;overflow:hidden;text-align:left}
+.media-card .photo,.media-card>img {width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;border-radius:0}
+.media-card .photo img {height:100%}
+.media-card>span {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px;font-weight:800}
+.media-card i {color:var(--ink);background:var(--orange);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-style:normal}
+.credits {margin-top:20px;font-size:.9rem;color:#485362}
+.credits p {margin:0}
+#player {width:min(1100px,96vw);max-width:none;max-height:96svh;border:1px solid #69717d;border-radius:16px;padding:16px;color:white;background:var(--ink)}
+#player::backdrop {background:#06080be8}
+.player-head {margin-bottom:12px}
+.player-head h2 {font-size:clamp(1.05rem,2vw,1.6rem)}
+#player-body iframe,#player-body video {width:100%;height:min(68svh,680px);display:block;border:0;background:#0b1016}
+#player-body p {margin:8px 0}
+.faq-layout {display:grid;grid-template-columns: .8fr 1.2fr;gap:48px}
+details {border-bottom:1px solid #46505c}
+summary {list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;cursor:pointer;min-height:60px;padding:14px 0;font-size:1.05rem;font-weight:700}
+summary::-webkit-details-marker {display:none}
+summary:after {content:"+";font:24px monospace;color:var(--cyan)}
+details[open] summary:after {content:"−"}
+details p {padding:0 26px 18px 0}
+.gradient {background:linear-gradient(108deg,#ff5b1f,#ff2e63);color:var(--ink)}
+.gradient h2 {max-width:20ch}
+.gradient h2+p {margin-top:18px}
+.gradient .cta {color:white;background:var(--ink)}
+.gradient .placeholder {color:#292626}
+.phone {font-weight:800}
+.footer {padding:34px 0}
+.footer p {margin-top:14px}
+.footer nav {flex-wrap:wrap;gap:0 23px;margin-top:10px}
+.footer small {display:block;margin-top:24px;color:#b8bfca}
+.foot-contact {margin-top:8px}
+.foot-contact .cta {background:none;color:white;text-decoration:underline}
+.sticky-wa {display:none}
+@media (prefers-reduced-motion:no-preference){
+  .reveal {transition:opacity .42s ease,transform .42s ease}
+  .reveal.waiting {opacity:0;transform:translateY(16px)}
+  .media-card,.course {transition:transform .2s}
+  .media-card:hover,.course:hover {transform:translateY(-3px)}
+}
+@media(max-width:1024px){
+  .desktop-nav,.header-cta {display:none}
+  .burger {display:grid}
+  .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-copy {max-width:70%}
+  .hud {bottom:18px}
+}
+@media(min-width:1025px){.hero-copy{max-width:58%}}
+@media(max-width:640px){
+  :root {--bar:66px}
+  .wrap {width:calc(100% - 40px)}
+  .hero-inner {min-height:100svh;padding-block:100px 50px;align-items:flex-end}
+  .hero-copy {max-width:100%}
+  .hero:after {background:linear-gradient(0deg,#0f1218eb 0%,#0f1218c9 50%,#0f121875 100%),linear-gradient(180deg,#0f121875,transparent 30%)}
+  h1 {font-size:2.5rem;overflow-wrap:break-word}
+  .hud {bottom:13px;font-size:.7rem}.hud span:not(:first-child) {display:none}
+  .trust ul {grid-template-columns:repeat(2,1fr);padding-block:22px;gap:18px 10px}
+  .trust li {font-size:.89rem;padding-left:10px}
+  .split,.cards,.gallery,.faq-layout,.timeline {grid-template-columns:1fr}
+  .timeline {gap:0}
+  .timeline li {border:0;border-left:1px solid #58646d;padding:0 0 20px 16px}
+  .timeline li:before {top:7px;left:-4px}
+  .stats {grid-template-columns:1fr;gap:12px}
+  .stats b {display:inline}
+  .tall {height:auto;aspect-ratio:1.25}
+  .director .photo {width:min(260px,100%)}
+  .cards {gap:25px}
+  .sticky-wa.visible {display:flex;position:fixed;inset:auto 20px max(12px,env(safe-area-inset-bottom));z-index:6;box-shadow:0 4px 22px #0006}
+  #player {padding:12px;width:96vw}
+  #player-body iframe {height:68svh}
+}
+@media(min-width:641px) and (max-width:1100px){.hero-copy{max-width:76%}.hero h1{font-size:clamp(2.2rem,4.7vw,3rem)}}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after {scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+
+/* Contact, footer and tablet refinements */
+#contacts .wrap {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);align-items:center;gap:clamp(28px,6vw,84px)}
+#contacts .contact-copy {max-width:680px}
+#contacts .contact-copy>p {max-width:50ch}
+#contacts .contact-copy .actions {margin-top:26px}
+.contact-card {padding:clamp(24px,3vw,36px);border:1px solid #ffffff9c;border-radius:18px;background:#f4f5f7;color:#14171d;box-shadow:0 16px 40px #46100f25}
+.contact-card h3 {margin-bottom:16px;font-size:1.4rem;color:#14171d}
+.contact-card .phone {display:block;font-size:clamp(1.5rem,2vw,1.75rem);font-weight:850;line-height:1.25;text-decoration:none;white-space:nowrap}
+.contact-card .contact-address {display:grid;grid-template-columns:36px minmax(0,1fr);align-items:start;gap:12px;margin-top:20px;color:#14171d;font-size:1.05rem;line-height:1.5}
+.contact-card .contact-address>span:first-child {display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#14171d;color:#fff;font-size:1.35rem;font-weight:900}
+.contact-card .contact-address>span:last-child {display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.contact-card .contact-address a {min-height:40px;color:#14171d;font-size:.97rem}
+.footer-grid {display:grid;grid-template-columns:1.35fr 1fr 1.2fr .8fr;gap:34px;align-items:start}
+.footer-brand .brand {margin-bottom:4px}
+.footer-brand p,.footer-brand small {display:block;margin-top:12px}
+.footer-brand small {margin-top:22px;color:#b8bfca}
+.footer-grid>nav {display:grid;align-content:start;gap:7px}
+.footer-grid>nav a {min-height:38px}
+.footer-contacts {display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.footer-contacts .phone {font-size:1.35rem;line-height:1.3;text-decoration:none;white-space:nowrap}
+.footer-contacts .button {min-height:42px}
+.footer-address {margin:4px 0 0!important;line-height:1.5}
+.footer-pin {display:inline-flex;margin-right:6px;color:var(--cyan);vertical-align:middle}
+.footer-pin svg {width:18px;height:18px}
+.map-link {display:inline-flex;min-height:38px;align-items:center;color:#c8f5fc;text-underline-offset:3px}
+.footer-company {display:inline-flex;min-height:44px;align-items:center;gap:8px;color:#fff;font-weight:800;text-underline-offset:4px}
+.footer-company span {color:var(--cyan);font-size:1.2rem}
+.faq-layout {grid-template-columns:minmax(250px,.8fr) minmax(0,1.2fr);align-items:start;gap:clamp(36px,7vw,100px)}
+.faq-aside {position:sticky;top:calc(var(--bar) + 24px);align-self:start}
+.faq-aside h2 {font-size:clamp(1.8rem,3.6vw,3.45rem)}
+.faq-aside p {margin-top:18px;max-width:30ch;color:#d8dee6}
+.faq-aside .button {margin-top:20px}
+#faq details {padding-inline:14px;border-radius:10px;transition:background .18s ease}
+#faq details[open] {background:#292f38}
+#faq summary {font-size:clamp(1.125rem,1.35vw,1.25rem)}
+#faq summary:after {display:grid;place-items:center;flex:none;width:34px;height:34px;border:1px solid #22d3ee88;border-radius:50%;font-size:1.75rem;font-weight:700}
+#company .korea h3 {font-size:clamp(1.09rem,1.65vw,1.55rem)}
+#company .seoul-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px);margin-top:18px}
+#company .seoul-layout figure {min-width:0;margin:0}
+#company .seoul-layout .photo {width:100%;aspect-ratio:1.31;border-radius:12px}
+#company .seoul-layout .photo img {width:100%;height:100%;object-fit:cover}
+#company .seoul-copy p {max-width:58ch}
+#company .seoul-copy>a {display:inline-flex;min-height:44px;align-items:center;margin-top:14px;font-weight:800}
+.class-partner {display:flex;align-items:center;gap:12px;width:fit-content;max-width:100%;margin-top:26px;padding:14px 18px;border:1px solid #d7dbe0;border-radius:12px;background:#fff;color:#29313b}
+.class-partner>span {display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#ff5b1f;color:#14171d;font-size:1.15rem}
+.class-partner svg {width:20px;height:20px}
+#company .press {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+#company .press li {min-width:0}
+#company .press a {position:relative;display:flex;flex-direction:column;gap:8px;height:100%;min-height:150px;padding:18px 42px 18px 18px;border:1px solid #d7dbe0;border-radius:14px;background:#fff;color:#14171d;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+#company .press a:hover {transform:translateY(-3px);box-shadow:0 10px 25px #14171d16}
+.press-source {font-size:.78rem;font-weight:800;color:#59616d}
+.press-source:after {content:" ·"}
+.press-separator {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.press-title {font-size:1rem;font-weight:800;line-height:1.4}
+.press-arrow {position:absolute;right:16px;bottom:15px;color:#006577;font-size:1.3rem;font-weight:800}
+.company-site-button {margin-top:20px}
+.company-site-button .button {border-color:#14171d;background:#14171d;color:#fff}
+#lessons .split {grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+#lessons .split>div {grid-column:1;grid-row:1}
+#lessons .lesson-photo {grid-column:2;grid-row:1;align-self:stretch;min-height:100%;aspect-ratio:1.25}
+#lessons .lesson-photo img {height:100%;object-fit:cover}
+.schedule-card {padding:clamp(22px,3vw,32px);border:0;background:linear-gradient(115deg,#ff5b1f 0%,#ff2e63 100%);color:#14171d;box-shadow:0 16px 34px #0003}
+.schedule-card h3,.dark .schedule-card h3 {color:#14171d;font-size:1.4rem}
+.schedule-card .time-slots {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.schedule-card .time-slots span {justify-content:center;min-width:0;padding:8px 6px;border:1px solid #ffffff45;background:#14171d;color:#fff;font-size:clamp(.94rem,1.4vw,1.2rem)}
+.schedule-card .schedule-days {color:#14171d;font-weight:900}
+.schedule-card .schedule-note {color:#28202a}
+.schedule-card .schedule-address {grid-template-columns:40px minmax(0,1fr);font-size:clamp(1.05rem,1.45vw,1.22rem);line-height:1.45;color:#14171d}
+.schedule-card .schedule-address>span:first-child {display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#14171d;color:#fff;font-size:1.45rem;font-weight:900}
+.schedule-card .schedule-address>span:first-child svg {width:20px;height:20px}
+.contact-card .contact-address>span:first-child svg {width:20px;height:20px}
+.schedule-card .schedule-address>span:last-child {display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.schedule-card .schedule-address a {color:#14171d;font-weight:900}
+.schedule-card>.button,.schedule-card>.button:hover {background:#14171d;color:#fff}
+.schedule-card>.button {min-height:50px;margin-top:5px}
+.hero .hero-copy {max-width:760px}
+@media(min-width:1280px){#hero h1 {max-width:22ch;font-size:4rem}}
+@media(max-width:1100px) and (min-width:641px){
+  .gallery,.media-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  #courses .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #courses .course:nth-child(3) {grid-column:1/-1}
+  #lessons .split {grid-template-columns:1fr;gap:24px}
+  #lessons .split>div,#lessons .lesson-photo {grid-column:1;grid-row:auto}
+  #lessons .lesson-photo {width:100%;aspect-ratio:1.8;min-height:0}
+  .timeline {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}
+  .footer-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px) and (min-width:641px){
+  #contacts .wrap {grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:28px}
+  .contact-card .phone {font-size:1.5rem}
+}
+@media(max-width:700px){#company .press {grid-template-columns:1fr}}
+@media(max-width:640px){
+  #contacts .wrap {grid-template-columns:1fr;gap:28px}
+  .faq-layout {grid-template-columns:minmax(0,1fr)}
+  .contact-card {padding:22px}
+  .contact-card .contact-address {grid-template-columns:36px minmax(0,1fr)}
+  .footer-grid {grid-template-columns:1fr;gap:22px}
+  .footer-contacts .phone {font-size:1.35rem}
+  .footer-grid>nav {grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+  .footer-company {min-height:38px}
+  .faq-aside {position:static}
+  .faq-layout {gap:28px}
+  #company .seoul-layout {grid-template-columns:1fr;gap:18px}
+  #company .seoul-layout .photo {aspect-ratio:1.31}
+  #company .press {grid-template-columns:1fr}
+  #lessons .split {grid-template-columns:1fr}
+  #lessons .split>div,#lessons .lesson-photo {grid-column:1;grid-row:auto}
+  #lessons .lesson-photo {aspect-ratio:1.4}
+  .schedule-card .time-slots {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .schedule-card .time-slots span {font-size:1.1rem}
+  .schedule-card .schedule-address {font-size:1.08rem}
+  .hud {display:none}
+}
+@media(min-width:1280px){#hero h1 {font-size:4rem}}
+@media(prefers-reduced-motion:no-preference){html.reveal-enabled .reveal.waiting {opacity:0;transform:translateY(16px)}}
+
+
+/* Layout fixes 2026-12-01 (Claude) */
+/* 1. Korea + Seoul: readable text next to photos */
+#company .korea {grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px)}
+#company .korea h3,#company .seoul h3 {font-size:clamp(1.45rem,2.1vw,1.9rem)}
+#company .korea p,#company .seoul-copy p {font-size:clamp(1.05rem,1.35vw,1.22rem);line-height:1.65}
+#company .korea h3+p {margin-top:16px}
+/* 2. Spacing between company sub-blocks */
+#company .class-partner {margin:32px 0 56px}
+#company .stats {margin-bottom:0}
+#company .class-partner+h3 {margin-top:0}
+/* 3. Compact course cards */
+.course {gap:12px;padding:26px 24px}
+.course.featured {padding:25px 23px}
+.course h3 {font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.25}
+.course .price {font-size:clamp(1.6rem,2.3vw,2.25rem);margin-top:2px}
+.course ul {margin-top:2px}
+.course .button {margin-top:auto}
+.course ul+.button,.course p+.button {margin-top:auto}
+#courses .cards {align-items:stretch}
+#courses .course>*:nth-last-child(2) {margin-bottom:12px}
+/* 4. Lessons: keep photo inside the container */
+#lessons .split {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:stretch}
+#lessons .lesson-photo {aspect-ratio:auto;min-height:0;height:100%;width:100%;max-height:640px;border-radius:16px}
+#lessons .lesson-photo img {width:100%;height:100%;object-fit:cover}
+#lessons .safety-title {margin-top:40px}
+/* 5. Location icon aligned with the first line of the address */
+.schedule-card .schedule-address,.contact-card .contact-address {display:grid;grid-template-columns:36px minmax(0,1fr);align-items:start;gap:12px}
+.schedule-card .schedule-address>span:first-child,.contact-card .contact-address>span:first-child {width:36px;height:36px;margin-top:0}
+.schedule-card .schedule-address>span:last-child,.contact-card .contact-address>span:last-child {line-height:1.4;padding-top:calc((36px - 1.4em) / 2)}
+.schedule-card .schedule-address a,.contact-card .contact-address a {min-height:32px}
+@media(max-width:1100px) and (min-width:641px){
+  #lessons .split {grid-template-columns:1fr;gap:24px}
+  #lessons .lesson-photo {height:auto;aspect-ratio:1.8}
+}
+@media(max-width:640px){
+  #company .korea {grid-template-columns:1fr}
+  #lessons .split {grid-template-columns:1fr;gap:24px}
+  #lessons .lesson-photo {height:auto;aspect-ratio:1.4}
+  #company .class-partner {margin:24px 0 40px}
+  .course {padding:22px}
+  .course.featured {padding:21px}
+}
+.course-level {display:block;margin-bottom:6px;font:800 .78rem/1.2 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
+.course h3 {font-size:clamp(1.05rem,1.35vw,1.2rem)}
+.course p {line-height:1.5}
+
+/* Fixes round 2 (Claude) */
+#company .seoul-layout {margin-top:0;align-items:center}
+#company .seoul-copy h3+p {margin-top:16px}
+#company .class-partner {margin:40px 0}
+#lessons .lesson-photo img {object-position:82% 50%}
+.footer {margin-top:-1px;position:relative}
+
+.swipe-hint {display:none}
+/* Shorter phone version */
+@media(max-width:640px){
+  .band {padding:48px 0}
+  h2 {font-size:1.7rem}
+  .lead {font-size:1rem;margin-top:12px}
+  .kicker {margin-bottom:8px}
+  /* swipe rows instead of long stacks */
+  #company .gallery,#company .press,#courses .cards,#videos .media-grid {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:4px 20px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #company .gallery::-webkit-scrollbar,#company .press::-webkit-scrollbar,#courses .cards::-webkit-scrollbar,#videos .media-grid::-webkit-scrollbar {display:none}
+  #company .gallery>*,#company .press>li,#videos .media-grid>* {flex:0 0 78%;scroll-snap-align:start}
+  #courses .cards {padding-top:22px;align-items:stretch}
+  #courses .cards>.course {flex:0 0 86%;scroll-snap-align:start}
+  #courses .cards>.course:nth-child(3) {grid-column:auto}
+  #company .press a {min-height:120px}
+  .swipe-hint {display:block;margin-top:6px;font-size:.82rem;color:#7b8492}
+  .dark .swipe-hint {color:#9aa3af}
+  /* company */
+  #company .korea .photo {aspect-ratio:1.6}
+  #company .korea {margin-top:24px}
+  #company .korea h3,#company .seoul h3 {font-size:1.3rem}
+  #company .korea p,#company .seoul-copy p {font-size:1rem;line-height:1.55}
+  #company .seoul {margin-block:28px;padding-block:24px}
+  .stats {grid-template-columns:repeat(3,1fr);gap:8px;margin:28px 0 0;padding-block:18px;text-align:left}
+  .stats b {display:block;font-size:1.35rem}
+  .stats li {font-size:.78rem;line-height:1.3}
+  #company .class-partner {margin:24px 0;font-size:.92rem}
+  /* skills: no big photo, 2x2 grid */
+  #skills .tall {display:none}
+  #skills .skills {display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  #skills .skills li {flex-direction:column;gap:6px;padding:12px 0}
+  #skills .skills h3 {font-size:1rem}
+  #skills .skills p {font-size:.88rem;line-height:1.4}
+  /* director */
+  .director .photo {width:160px}
+  blockquote {font-size:1.05rem;margin-top:16px}
+  /* instructor: one photo */
+  .instructor-photos {display:block}
+  .instructor-photos .photo:not(:first-child) {display:none}
+  .instructor-photos .photo:first-child {aspect-ratio:1.1}
+  .instructor-photos .photo:first-child img {object-position:50% 30%}
+  .achievements li {margin-block:6px;font-size:.95rem}
+  /* lessons: compact timeline 2x2, no photo */
+  #lessons .lesson-photo {display:none}
+  .timeline {display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin:24px 0 28px}
+  .timeline li {border:0;border-top:1px solid #58646d;padding:10px 0 0;font-size:.88rem;line-height:1.4}
+  .timeline li:before {top:-4px;left:0}
+  #lessons .safety-title {margin-top:28px}
+  .checks li {font-size:.92rem}
+  /* faq + contacts + footer */
+  #faq summary {min-height:52px;padding:10px 0;font-size:1rem}
+  .faq-aside p,.faq-aside .button {display:none}
+  #contacts .wrap {gap:20px}
+  .footer {padding:28px 0}
+  .footer-grid>nav {display:none}
+  .footer-grid {gap:16px}
+}
+@media(max-width:640px){#courses .course .button{font-size:.92rem;padding:10px 16px;width:100%}}
+/* Phone hero: no empty space above the headline */
+@media(max-width:640px){
+  #hero,.hero {min-height:0}
+  .hero-inner {min-height:0;padding-block:calc(var(--bar) + 28px) 36px;align-items:flex-start}
+  .hero h1,#hero h1 {font-size:2.15rem;margin:.3em 0 .25em}
+  .hero .lead,.hero-copy>p {font-size:.98rem}
+}
+/* Photo crops (round 4) */
+#skills .tall img {object-position:88% 40%}
+@media(max-width:640px){
+  .director .photo {width:100%;aspect-ratio:4/3}
+  .director .photo img {object-position:50% 30%}
+}
+/* Phone: less text, visible video (round 5) */
+@media(max-width:640px){
+  #hero,.hero {min-height:82svh}
+  #hero .hero-inner {min-height:82svh;padding-block:calc(var(--bar) + 20px) 32px;align-items:flex-end}
+  #hero h1 span,#hero .hero-lead,#hero .actions .outline {display:none}
+  #hero h1 {font-size:2.3rem;margin:.25em 0 .4em}
+  #hero .actions {margin-top:0}
+  .hero:after {background:linear-gradient(0deg,#0f1218f2 0%,#0f1218cc 32%,#0f121840 62%,#0f121800 100%),linear-gradient(180deg,#0f121899,transparent 22%)}
+  #company>.wrap>.lead,#courses .lead,#instructor .lead,#contacts .contact-copy>p,.director blockquote,.schedule-note {display:none}
+  #skills .skills p {display:none}
+  #skills .skills li {padding:10px 0}
+  .timeline li {font-size:0}
+  .timeline li strong {font-size:.92rem}
+}
+/* Video cards (round 6) */
+.media-card .photo img {object-fit:cover}
+.media-card[data-vertical] .photo img {object-position:50% 35%}
+#player-body video.vertical {width:auto;max-width:100%;height:min(80svh,760px);margin-inline:auto}
+
+/* WhatsApp icon: background image instead of mask (round 7) */
+.cta:before {content:"";display:inline-block;flex:none;width:20px;height:20px;margin-right:10px;vertical-align:-4px;background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTQxNzFkIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAuOCAxMS41YTguOCA4LjggMCAwIDEtMTMgNy43TDMgMjAuNWwxLjMtNC42YTguOCA4LjggMCAxIDEgMTYuNS00LjRaIi8+PHBhdGggZD0iTTguMSA3LjJjLjUtLjQgMSAuMSAxLjMuOGwuNyAxLjVjLjIuNC0uMS44LS43IDEuMy44IDEuNSAxLjggMi41IDMuNSAzLjMuNS0uNS45LTEuMiAxLjMtMS4xbDIgMWMuNS4zLjQuOSAwIDEuNS0uNS44LTEuNCAxLjEtMi40LjktMy4zLS44LTYuNy00LTctNy4xLS4xLTEgLjUtMS44IDEuMy0yLjFaIiBmaWxsPSIjMTQxNzFkIiBzdHJva2U9Im5vbmUiLz48L3N2Zz4=") center/contain no-repeat;-webkit-mask:none;mask:none}
+.gradient .cta:before,.schedule-card>.button.cta:before,.foot-contact .cta:before {background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAuOCAxMS41YTguOCA4LjggMCAwIDEtMTMgNy43TDMgMjAuNWwxLjMtNC42YTguOCA4LjggMCAxIDEgMTYuNS00LjRaIi8+PHBhdGggZD0iTTguMSA3LjJjLjUtLjQgMSAuMSAxLjMuOGwuNyAxLjVjLjIuNC0uMS44LS43IDEuMy44IDEuNSAxLjggMi41IDMuNSAzLjMuNS0uNS45LTEuMiAxLjMtMS4xbDIgMWMuNS4zLjQuOSAwIDEuNS0uNS44LTEuNCAxLjEtMi40LjktMy4zLS44LTYuNy00LTctNy4xLS4xLTEgLjUtMS44IDEuMy0yLjFaIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9Im5vbmUiLz48L3N2Zz4=")}
+.button.cta {align-items:center;justify-content:center;line-height:1.2}
+.header-cta {white-space:nowrap;padding-inline:20px}
+/* Social links (round 8) */
+.socials {display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.socials[hidden] {display:none}
+.socials .social-link {display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:8px 16px;border-radius:999px;border:1px solid currentColor;font-weight:700;text-decoration:none;color:inherit}
+.socials .social-link svg {width:20px;height:20px;flex:none}
+.contact-card .socials .social-link {color:#14171d;border-color:#14171d33;background:#fff}
+.contact-card .socials .social-link:hover {border-color:#14171d}
+.footer .socials .social-link {color:#fff;border-color:#ffffff40}
+.footer .socials .social-link:hover {border-color:var(--cyan,#22d3ee);color:var(--cyan,#22d3ee)}
+
+</style>
+</head><body id="top"><a class="skip" href="#main">Перейти к содержимому</a>
+<header class="topbar">
+<div class="wrap navrow"><a class="brand" href="#top" aria-label="DQB Academy — на главную"><img src="/storage/app/media/academy/dqb-logo.svg" width="42" height="42" alt=""><span>DQB <b>Academy</b></span></a>
+<nav class="desktop-nav" aria-label="Основное меню"><a href="#company">О компании</a><a href="#courses">Курсы</a><a href="#instructor">Инструктор</a><a href="#lessons">Занятия</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav><a class="button cta header-cta" data-cta="header" href="#contacts">Записаться в WhatsApp</a>
+<button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button></div></header>
+<dialog id="mobile-menu">
+<div class="menu-inner">
+<div class="menu-head"><a class="brand" href="#top" aria-label="DQB Academy — на главную"><img src="/storage/app/media/academy/dqb-logo.svg" width="42" height="42" alt=""><span>DQB <b>Academy</b></span></a><button class="close" type="button" data-dismiss aria-label="Закрыть меню">×</button></div>
+<nav aria-label="Мобильное меню"><a href="#company">О компании</a><a href="#courses">Курсы</a><a href="#instructor">Инструктор</a><a href="#lessons">Занятия</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav><a class="button cta " data-cta="header" href="#contacts">Записаться в WhatsApp</a></div></dialog>
+<main id="main" tabindex="-1">
+<section class="hero" id="hero" aria-labelledby="hero-title">
+<picture class="hero-poster" aria-hidden="true"><source media="(max-width:640px)" srcset="/storage/app/media/academy/flight-sky-mobile.webp" type="image/webp"><source media="(max-width:640px)" srcset="/storage/app/media/academy/flight-sky.jpg"><img src="/storage/app/media/academy/hero-flight-wide-poster.jpg" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+<video id="hero-film" aria-hidden="true" tabindex="-1" autoplay muted loop playsinline></video>
+<script>
+  // Assign the matching poster before the video element's first paint.
+  document.querySelector('#hero-film').poster = matchMedia('(max-width:640px)').matches
+    ? '/storage/app/media/academy/flight-sky-mobile.webp' : '/storage/app/media/academy/hero-flight-wide-poster.jpg';
+</script>
+<div class="wrap hero-inner">
+<div class="hero-copy" style="max-width:760px;text-shadow:0 2px 14px #0008">
+<p class="eyebrow"><i></i>Школа FPV-пилотирования в Павлодаре</p>
+<h1 id="hero-title">Научим управлять дронами <span>— от первого полёта до настройки и ремонта</span></h1>
+<p class="hero-lead">DQB Academy — школа компании DQB Group, у которой есть опыт сборки беспилотников вместе с корейским партнёром PRENEU. Вся техника наша: дроны, пульты, очки и симуляторы.</p>
+<div class="actions"><a class="button cta " data-cta="hero" href="#contacts">Записаться в WhatsApp</a><a class="button outline" href="#courses">Смотреть курсы</a></div>
+<p class="hero-price">Вводное занятие — <span data-price="intro"></span></p></div>
+<div class="hud" aria-hidden="true"><span class="hud-rec">● REC</span><span>ALT 012 m</span><span>BAT 16.4 V</span></div></div></section>
+<section class="trust" aria-label="Факты о школе">
+<ul class="wrap">
+<li>Совместный проект с PRENEU, Южная Корея</li>
+<li>Более 10 лет компании DQB на рынке</li>
+<li>Группы до 5 человек</li>
+<li>Своя техника не нужна</li></ul></section>
+<section id="company" class="band light">
+<div class="wrap">
+<p class="kicker">О компании</p>
+<h2>За школой — компания, которая работает с дронами всерьёз</h2>
+<p class="lead">DQB Group — павлодарская группа компаний. Мы работаем с техникой, участвуем в тендерах и развиваем направление беспилотников. Именно из этого опыта выросла DQB Academy.</p>
+<div class="split korea">
+<picture class="photo "><source srcset="/storage/app/media/academy/korea-ceremony-480.webp 480w, /storage/app/media/academy/korea-ceremony.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/korea-ceremony.jpg" width="1920" height="1072" alt="Подписание соглашения с PRENEU в Южной Корее" loading="lazy" decoding="async"></picture><div>
+<h3>Партнёрство с Кореей</h3>
+<p>Мы подписали соглашение о совместном предприятии с PRENEU — южнокорейским производителем профессиональных дронов. Корейские партнёры обучали наших специалистов на своих производствах, а в Павлодаре мы запустили сборку беспилотников самолётного типа и квадрокоптеров.</p></div></div>
+<article class="seoul">
+<div class="seoul-layout"><div class="seoul-copy">
+<h3>Сеул, 2026</h3>
+<p>15 сентября 2026 года в Сеуле Главе государства Касым-Жомарту Токаеву представили совместные инвестиционные проекты Казахстана и Южной Кореи. Среди них — производство дронов: проект DQB Group и PRENEU был представлен на экспозиции.</p>
+<a href="https://www.akorda.kz/ru/glave-gosudarstva-predstavili-investicionnye-proekty-kazahstana-i-yuzhnoy-korei-1585719" target="_blank" rel="noopener noreferrer">Подробнее на сайте Акорды</a></div>
+<figure>
+<picture class="photo "><source srcset="/storage/app/media/academy/president-drones-expo.webp" type="image/webp"><img src="/storage/app/media/academy/president-drones-expo.jpg" width="880" height="670" alt="Осмотр экспозиции дронов в Сеуле 15 сентября 2026 года" loading="lazy" decoding="async"></picture><figcaption>Фото: akorda.kz</figcaption></figure>
+</div></article>
+<div class="gallery">
+<figure>
+<picture class="photo "><source srcset="/storage/app/media/academy/production-vtol-480.webp 480w, /storage/app/media/academy/production-vtol.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/production-vtol.jpg" width="1920" height="1080" alt="Беспилотник самолётного типа" loading="lazy" decoding="async"></picture><figcaption>Беспилотник самолётного типа</figcaption></figure>
+<figure>
+<picture class="photo "><source srcset="/storage/app/media/academy/production-quad-480.webp 480w, /storage/app/media/academy/production-quad.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/production-quad.jpg" width="1920" height="1080" alt="Промышленный квадрокоптер" loading="lazy" decoding="async"></picture><figcaption>Промышленный квадрокоптер</figcaption></figure>
+<figure>
+<picture class="photo "><source srcset="/storage/app/media/academy/workshop-480.webp 480w, /storage/app/media/academy/workshop.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/workshop.jpg" width="1920" height="1080" alt="Наша мастерская в Павлодаре" loading="lazy" decoding="async"></picture><figcaption>Наша мастерская в Павлодаре</figcaption></figure></div>
+<ul class="stats">
+<li><b>10+</b> лет на рынке</li>
+<li><b>300+</b> выполненных контрактов</li>
+<li><b>11 000 м²</b> складов и производства</li></ul>
+<p class="class-partner"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5 9 5M5 10v9m4-9v9m6-9v9m4-9v9M3 21h18M2 9h20"/></svg></span> Социальный партнёр Колледжа информационных технологий Павлодара.</p>
+<h3>О нас пишут</h3>
+<ul class="press">
+<li><a href="https://forbes.kz/articles/novaya-vysota-kazahstan-i-koreya-zapuskayut-sovmestnoe-proizvodstvo-dronov-9972c7" target="_blank" rel="noopener noreferrer"><span class="press-source">Forbes Kazakhstan</span><span class="press-separator">·</span><span class="press-title">Новая высота: Казахстан и Корея запускают совместное производство дронов</span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://kazpravda.kz/n/v-pavlodare-nachnut-sobirat-drony/" target="_blank" rel="noopener noreferrer"><span class="press-source">Казахстанская правда</span><span class="press-separator">·</span><span class="press-title">В Павлодаре начнут собирать дроны</span><span class="press-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.inbusiness.kz/ru/news/v-kazahstane-zapuskayut-odno-iz-krupnejshih-proizvodstv-bespilotnikov" target="_blank" rel="noopener noreferrer"><span class="press-source">Inbusiness.kz</span><span class="press-separator">·</span><span class="press-title">В Казахстане запускают одно из крупнейших производств беспилотников</span><span class="press-arrow" aria-hidden="true">↗</span></a></li></ul><p class="company-site-button"><a class="button outline" href="https://www.dqb.kz/ru" target="_blank" rel="noopener noreferrer">Сайт DQB Group</a></p></div></section>
+
+<section id="director" class="band dark">
+<div class="wrap">
+<div class="split person director">
+<picture class="photo "><source srcset="/storage/app/media/academy/director-erzhan-auezov.webp" type="image/webp"><img src="/storage/app/media/academy/director-erzhan-auezov.jpg" width="447" height="447" alt="Ержан Ауезов, руководитель DQB Group" loading="lazy" decoding="async"></picture><div>
+<p class="kicker">Руководитель DQB Group</p>
+<h2>Ержан Ауезов</h2>
+<p>Под руководством Ержана Ауезова компания договорилась о совместном предприятии с южнокорейским производителем дронов PRENEU и запустила в Павлодаре сборку беспилотников. Этот опыт лёг в основу DQB Academy: мы учим тому, в чём разбираемся сами.</p><blockquote>«Дроны уже не просто инструмент видеосъёмки».<cite>Forbes Kazakhstan</cite></blockquote><!-- TODO(DQB): биография и видеообращение после подтверждения. --></div></div></div></section>
+
+<section id="skills" class="band light">
+<div class="wrap">
+<div class="split"><div>
+<p class="kicker">Чему научим</p>
+<h2>Не просто летать, а понимать технику</h2>
+<ul class="skills">
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg><div>
+<h3>Пилотирование</h3>
+<p>От спокойного полёта до гоночной трассы с воротами.</p></div></li>
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M7 22h10m-5-4v4"/></svg><div>
+<h3>Симулятор</h3>
+<p>Отрабатываем манёвры без риска разбить дрон.</p></div></li>
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M9 3v6m7 0v6m-8 0v6"/></svg><div>
+<h3>Настройка</h3>
+<p>Прошивка и настройка полётного контроллера и связи.</p></div></li>
+<li><svg class="line-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 21 8-8a6 6 0 0 0 8-8l-4 4-3-3 4-4a6 6 0 0 0-8 8l-7 8z"/></svg><div>
+<h3>Сборка и ремонт</h3>
+<p>Пайка, замена деталей, разбор поломок.</p></div></li></ul></div>
+<picture class="photo tall"><source srcset="/storage/app/media/academy/ivan-assembly-480.webp 480w, /storage/app/media/academy/ivan-assembly.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/ivan-assembly.jpg" width="1920" height="1072" alt="Иван настраивает дрон в мастерской" loading="lazy" decoding="async"></picture></div></div></section>
+
+<section id="courses" class="band dark">
+<div class="wrap">
+<h2>Курсы</h2>
+<p class="lead">Все курсы по программе нашего главного инструктора. Дроны, пульты, очки и симулятор даём мы.</p>
+<div class="cards">
+<article class="course ">
+<h3><span class="course-level">Пробное</span>Вводное занятие</h3>
+<p class="price"><span data-price="intro"></span></p>
+<p class="duration">1 час</p>
+<ul>
+<li>Полёт в симуляторе и короткий полёт на учебном дроне с инструктором</li>
+<li>Родитель может прийти и посмотреть класс</li></ul><a class="button cta " data-cta="course-intro" href="#contacts">Записаться на вводное</a></article>
+<article class="course featured"><span class="flag">С чего начать</span>
+<h3><span class="course-level">Уровень 1</span>«Основы»</h3>
+<p class="price"><span data-price="basics"></span> <small>за курс</small></p>
+<p class="duration">1 месяц, 8 занятий по 2 часа, 2 раза в неделю</p>
+<ul>
+<li>Уверенный полёт, трасса из 3–5 ворот, правила безопасности</li></ul><a class="button cta " data-cta="course-1" href="#contacts">Записаться на «Основы»</a></article>
+<article class="course ">
+<h3><span class="course-level">Уровень 2</span>«Профессиональная подготовка»</h3>
+<p class="price"><span data-price="monthly"></span> <small>в месяц</small></p>
+<p class="alternative">или <span data-price="full"></span> при оплате курса сразу</p>
+<p class="duration">4 месяца, 32 занятия по 2 часа</p>
+<ul>
+<li>Акро-пилотирование, гоночная трасса 8–10 ворот, настройка Betaflight и ELRS, пайка и ремонт</li></ul><a class="button cta " data-cta="course-2" href="#contacts">Записаться на уровень 2</a></article></div>
+<p class="swipe-hint" aria-hidden="true">Листайте вбок →</p><p class="note">Цены ориентировочные, точную стоимость уточняйте в WhatsApp</p></div></section>
+
+<section id="instructor" class="band light">
+<div class="wrap">
+<article class="split person instructor">
+<div class="instructor-photos">
+<picture class="photo "><source srcset="/storage/app/media/academy/ivan-doronin-480.webp 480w, /storage/app/media/academy/ivan-doronin.webp 648w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/ivan-doronin.jpg" width="648" height="810" alt="Иван Доронин в FPV-очках" loading="lazy" decoding="async"></picture>
+<picture class="photo "><source srcset="/storage/app/media/academy/ivan-portrait-480.webp 480w, /storage/app/media/academy/ivan-portrait.webp 604w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/ivan-portrait.jpg" width="604" height="1080" alt="Иван с пультом управления" loading="lazy" decoding="async"></picture>
+<picture class="photo "><source srcset="/storage/app/media/academy/ivan-ground-station-480.webp 480w, /storage/app/media/academy/ivan-ground-station.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/ivan-ground-station.jpg" width="1920" height="1072" alt="Иван работает с наземной станцией управления" loading="lazy" decoding="async"></picture></div><div>
+<p class="kicker">Главный инструктор DQB Academy</p>
+<h2>Иван Доронин</h2>
+<p class="lead">Иван написал программу обучения DQB Academy и сам ведёт занятия. Он летает так, как в наших роликах, и учит этому с нуля.</p>
+<ul class="achievements">
+<li>3 место на республиканском чемпионате WorldSkills Kazakhstan</li>
+<li>Участник соревнований по дрон-рейсингу AITU KazRoboDrone</li>
+<li>Участник чемпионата DostiSkills</li>
+<li>Обучение и стажировка в Южной Корее</li></ul><!-- TODO(DQB): уточнить компетенцию и год WorldSkills, точное написание DostiSkills --></div></article></div></section>
+
+<section id="lessons" class="band dark">
+<div class="wrap">
+<h2>Как проходят занятия</h2><ol class="timeline">
+<li><strong>Пишете в WhatsApp.</strong> Подбираем удобное время.</li>
+<li><strong>Вводное занятие.</strong> Ребёнок пробует симулятор и учебный дрон, вы смотрите класс.</li>
+<li><strong>Обучение в группе.</strong> До 5 человек, 2 занятия в неделю по 2 часа.</li>
+<li><strong>Своя техника не нужна.</strong> Всё выдаём на занятии.</li></ol>
+<div class="split">
+<div>
+<div class="schedule-card"><h3>Расписание</h3><div class="time-slots"><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span></div><p class="schedule-days">Пн/Чт · Вт/Пт · Ср/Сб</p><p class="schedule-note">Занятия днём, слоты по 2 часа. После 14:00 — удобное время для школьников.</p><p class="schedule-address"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>г. Павлодар, ул. Каирбаева, 72<br><a href="https://2gis.kz/pavlodar/search/Каирбаева%2072" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС</a></span></p><a class="button cta" data-cta="schedule" href="#contacts">Записаться в WhatsApp</a></div>
+<h3 class="safety-title">Безопасность</h3>
+<ul class="checks">
+<li>Летаем в помещении на лёгких учебных дронах с защитой пропеллеров</li>
+<li>Зона полётов ограждена</li>
+<li>Зарядка аккумуляторов в огнеупорных мешках, в классе есть огнетушитель</li>
+<li>Пайка и зарядка только под присмотром инструктора</li></ul></div>
+<picture class="photo lesson-photo"><source srcset="/storage/app/media/academy/ivan-workshop-480.webp 480w, /storage/app/media/academy/ivan-workshop.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/ivan-workshop.jpg" width="1920" height="1072" alt="Иван в мастерской за рабочим столом с дроном" loading="lazy" decoding="async"></picture></div><!-- TODO(DQB): фото класса и учебных минивупов после получения. --></div></section>
+
+<section id="videos" class="band light">
+<div class="wrap">
+<h2>Посмотрите, как это выглядит</h2>
+<div class="cards media-grid"><button type="button" class="media-card" data-media="intro" aria-haspopup="dialog">
+<picture class="photo "><source srcset="/storage/app/media/academy/workshop-480.webp 480w, /storage/app/media/academy/workshop.webp 1920w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1024px) 48vw, 560px" type="image/webp"><img src="/storage/app/media/academy/workshop.jpg" width="1920" height="1080" alt="Мастерская DQB" loading="lazy" decoding="async"></picture><span>Смотреть вводный урок<i aria-hidden="true">▷</i></span></button><button type="button" class="media-card" data-media="video" data-video="/storage/app/media/academy/clip-workshop.mp4" data-poster="/storage/app/media/academy/clip-workshop-poster.jpg" aria-haspopup="dialog"><picture class="photo "><source srcset="/storage/app/media/academy/clip-workshop-poster.webp" type="image/webp"><img src="/storage/app/media/academy/clip-workshop-poster.jpg" width="1280" height="714" alt="Иван собирает и настраивает дрон в мастерской" loading="lazy" decoding="async"></picture><span>Как мы работаем с техникой<i aria-hidden="true">▷</i></span></button><button type="button" class="media-card" data-media="video" data-video="/storage/app/media/academy/clip-flight.mp4" data-poster="/storage/app/media/academy/clip-flight-poster.jpg" data-vertical aria-haspopup="dialog"><picture class="photo "><source srcset="/storage/app/media/academy/clip-flight-poster.webp" type="image/webp"><img src="/storage/app/media/academy/clip-flight-poster.jpg" width="720" height="1284" alt="Дрон DQB в полёте" loading="lazy" decoding="async"></picture><span>Полёт<i aria-hidden="true">▷</i></span></button></div>
+</div></section>
+
+<section id="faq" class="band dark">
+<div class="wrap">
+<div class="faq-layout">
+<div class="faq-aside"><h2>Вопросы родителей</h2><p>Не нашли ответ? Напишите нам в WhatsApp.</p><a class="button cta" data-cta="faq" href="#contacts">Написать в WhatsApp</a></div><div>
+<details><summary>Нужно ли покупать дрон или пульт?</summary>
+<p>Нет. Дроны, пульты, FPV-очки и симуляторы даём мы.</p></details>
+<details><summary>Это безопасно?</summary>
+<p>Да. Летаем в помещении на лёгких дронах с защитой пропеллеров, зона полётов ограждена, зарядка и пайка — под присмотром инструктора.</p></details>
+<details><summary>Сколько человек в группе?</summary>
+<p>До 5. Так инструктор успевает уделить внимание каждому.</p></details>
+<details><summary>Что если ребёнку не понравится?</summary>
+<p>Начните с вводного занятия за <span data-price="intro"></span> — станет понятно, интересно ли ему.</p></details>
+<details><summary>Как часто занятия?</summary>
+<p>2 раза в неделю по 2 часа. Время подбираем вместе.</p></details>
+<details><summary>Можно ли родителю присутствовать?</summary>
+<p>На вводном занятии — да, приходите посмотреть класс.</p></details>
+<details><summary>Как записаться?</summary>
+<p>Напишите нам в WhatsApp — ответим и подберём время.</p></details></div></div><!-- TODO(DQB): условия оплаты и пропусков после подтверждения. --></div></section>
+
+<section id="contacts" class="band gradient">
+<div class="wrap">
+<div class="contact-copy">
+<h2>Первый полёт — на вводном занятии</h2>
+<p>Напишите нам в WhatsApp, и мы подберём удобное время.</p>
+<div class="actions"><a class="button cta " data-cta="final" href="#contacts">Записаться в WhatsApp</a></div></div>
+<div class="contact-card"><h3>Контакты</h3><a class="phone" data-phone></a><p class="contact-address"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>г. Павлодар, ул. Каирбаева, 72<a href="https://2gis.kz/pavlodar/search/Каирбаева%2072" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС</a></span></p><div class="socials" hidden></div></div></div></section>
+
+</main>
+<footer class="footer">
+<div class="wrap footer-grid"><div class="footer-brand"><a class="brand" href="#top" aria-label="DQB Academy — на главную"><img src="/storage/app/media/academy/dqb-logo.svg" width="42" height="42" alt=""><span>DQB <b>Academy</b></span></a>
+<p>DQB Academy — школа FPV-пилотирования DQB Group, Павлодар</p><small>© 2026 DQB Group</small></div>
+<nav aria-label="Меню подвала"><a href="#company">О компании</a><a href="#courses">Курсы</a><a href="#instructor">Инструктор</a><a href="#lessons">Занятия</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+<div class="footer-contacts"><a class="phone" data-phone></a><a class="button cta " data-cta="footer" href="#contacts">WhatsApp</a><p class="footer-address"><span class="footer-pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>г. Павлодар, ул. Каирбаева, 72</p><a class="map-link" href="https://2gis.kz/pavlodar/search/Каирбаева%2072" target="_blank" rel="noopener noreferrer">Открыть в 2ГИС</a><div class="socials" hidden></div></div>
+<a class="footer-company" href="https://www.dqb.kz/ru" target="_blank" rel="noopener noreferrer">Сайт DQB Group <span aria-hidden="true">↗</span></a></div><!-- TODO(DQB): реквизиты после подтверждения. --></footer>
+<a class="button cta sticky-wa" data-cta="sticky" href="#contacts">Записаться в WhatsApp</a>
+<dialog id="player">
+<div class="player-head">
+<h2 id="player-title"></h2><button type="button" class="close" data-dismiss aria-label="Закрыть материал">×</button></div>
+<div id="player-body"></div></dialog>
+<script>
+'use strict';
+
+// TODO(DQB): подтвердить итоговые цены.
+// TODO(DQB): добавить казахский перевод, когда будет готов.
+window.DQB = {
+  baseUrl: 'https://www.dqb.kz/academy',
+  phone: '77071025042',
+  phoneLabel: '+7 707 102 5042',
+  socials: { Instagram: 'https://www.instagram.com/dqb_academy/', TikTok: 'https://www.tiktok.com/@dqb.academy' },
+  prices: { intro: 2500, basics: 30000, monthly: 35000, full: 120000 },
+  locale: 'ru',
+  messages: {
+    general: 'Здравствуйте! Хочу записаться в DQB Academy.',
+    'course-intro': 'Здравствуйте! Хочу записаться на вводное занятие в DQB Academy.',
+    'course-1': 'Здравствуйте! Хочу записаться на курс «Основы» в DQB Academy.',
+    'course-2': 'Здравствуйте! Хочу записаться на курс «Профессиональная подготовка» в DQB Academy.'
+  },
+  introVideo: 'https://pub-b629a25ea2fb4fbeb7699d5b49d48d1d.r2.dev/first-intro-lesson.mp4'
+};
+
+
+</script>
+<script>
+'use strict';
+
+const config = window.DQB;
+const currency = new Intl.NumberFormat(config.locale + '-KZ').format;
+const smallScreen = matchMedia('(max-width: 640px)');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedData = matchMedia('(prefers-reduced-data: reduce)');
+
+function whatsapp(key) {
+  const message = config.messages[key] || config.messages.general;
+  return 'https://wa.me/' + config.phone + '?text=' + encodeURIComponent(message);
+}
+
+function updateLinkTargets() {
+  document.querySelectorAll('[data-cta]').forEach(link => {
+    link.href = whatsapp(link.dataset.cta);
+    link.target = smallScreen.matches ? '_self' : '_blank';
+    link.rel = 'noopener noreferrer';
+  });
+}
+updateLinkTargets();
+smallScreen.addEventListener('change', updateLinkTargets);
+document.querySelectorAll('[data-price]').forEach(item => {
+  item.textContent = currency(config.prices[item.dataset.price]) + ' ₸';
+});
+document.querySelectorAll('[data-phone]').forEach(link => {
+  link.textContent = config.phoneLabel;
+  link.href = 'tel:+' + config.phone;
+});
+const socialLinks = Object.entries(config.socials).filter(([,url]) => url && url !== '#');
+const socialIcons = {
+  Instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  TikTok: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.7-.3-3.9-1.1v6.1c0 3.6-2.5 6.1-6 6.1-3.3 0-5.9-2.6-5.9-5.8 0-3.5 3-6.2 6.7-5.7v3.2c-1.7-.4-3.4.7-3.4 2.5 0 1.5 1.2 2.6 2.7 2.6 1.6 0 2.7-1.1 2.7-3.1V3h3.2Z"/></svg>'
+};
+document.querySelectorAll('.socials').forEach(group => {
+  for (const [name, url] of socialLinks) {
+    const a = document.createElement('a');
+    a.href = url;
+    a.className = 'social-link';
+    a.innerHTML = (socialIcons[name] || '') + '<span>' + name + '</span>';
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', name + ' DQB Academy (откроется в новой вкладке)');
+    group.append(a);
+  }
+  group.hidden = !socialLinks.length;
+});
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'EducationalOrganization',
+  name: 'DQB Academy',
+  telephone: '+' + config.phone,
+  areaServed: { '@type': 'City', name: 'Павлодар' },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'ул. Каирбаева, 72',
+    addressLocality: 'Павлодар',
+    addressCountry: 'KZ'
+  },
+  sameAs: socialLinks.map(([,url]) => url),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog', name: 'Курсы DQB Academy',
+    itemListElement: [
+      ['Вводное занятие',['intro']],
+      ['Уровень 1 «Основы»',['basics']],
+      ['Уровень 2 «Профессиональная подготовка»',['monthly','full']]
+    ].map(([name,keys]) => ({
+      '@type': 'Course', name, provider: { '@type': 'EducationalOrganization', name: 'DQB Academy' },
+      offers: keys.map(key => ({
+        '@type': 'Offer', price: config.prices[key], priceCurrency: 'KZT',
+        name: key === 'monthly' ? 'За месяц' : key === 'full' ? 'За весь курс' : name
+      }))
+    }))
+  }
+};
+if (config.baseUrl) {
+  const home = new URL(config.baseUrl.replace(/\/?$/, '/'));
+  const canonical = document.querySelector('link[rel=canonical]');
+  canonical.rel = 'canonical';
+  canonical.href = home.href;
+
+  organization.url = home.href;
+  document.querySelectorAll('[property="og:image"],[name="twitter:image"]').forEach(meta => {
+    meta.content = new URL('/storage/app/media/academy/og-workshop.jpg',home).href;
+  });
+}
+const structured = document.createElement('script');
+structured.type = 'application/ld+json';
+structured.textContent = JSON.stringify(organization);
+document.head.append(structured);
+
+// TODO(DQB): подключить согласованный счётчик к событию dqb:whatsapp.
+document.addEventListener('click', event => {
+  const link = event.target.closest('[data-cta]');
+  if (link) window.dispatchEvent(new CustomEvent('dqb:whatsapp', { detail: { placement: link.dataset.cta } }));
+});
+
+const menu = document.querySelector('#mobile-menu');
+const burger = document.querySelector('.burger');
+burger.addEventListener('click', () => {
+  menu.showModal();
+  burger.setAttribute('aria-expanded','true');
+  menu.querySelector('[data-dismiss]').focus();
+});
+menu.addEventListener('close', () => burger.setAttribute('aria-expanded','false'));
+menu.addEventListener('keydown', event => {
+  if (event.key !== 'Tab') return;
+  const links = menu.querySelectorAll('a[href],button');
+  const first = links[0];
+  const last = links[links.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
+});
+menu.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  menu.close();
+  if (link.hash && link.origin === location.origin) {
+    const section = document.getElementById(link.hash.slice(1));
+    if (section) {
+      section.tabIndex = -1;
+      section.focus({ preventScroll:true });
+    }
+  }
+});
+matchMedia('(min-width:1025px)').addEventListener('change', e => {
+  if (e.matches && menu.open) menu.close();
+});
+menu.querySelector('[data-dismiss]').addEventListener('click', () => menu.close());
+
+const header = document.querySelector('.topbar');
+const hero = document.querySelector('#hero');
+const quietSections = ['#company','#courses','#lessons','#videos','#faq','#contacts','.footer']
+  .map(selector => document.querySelector(selector));
+const sticky = document.querySelector('.sticky-wa');
+const menuSections = Array.from(document.querySelectorAll('.desktop-nav a'), a => document.querySelector(a.hash));
+let scheduled = false;
+function updateViewport() {
+  scheduled = false;
+  const top = header.offsetHeight + 18;
+  header.classList.toggle('scrolled',window.scrollY > 12);
+  const stickyCovered = quietSections.some(section => {
+    const rect = section.getBoundingClientRect();
+    return rect.top < innerHeight && rect.bottom > 0;
+  });
+  sticky.classList.toggle('visible', hero.getBoundingClientRect().bottom <= top &&
+    !stickyCovered);
+  const active = window.scrollY > 0 ? menuSections.filter(section => section.getBoundingClientRect().top <= top).at(-1) : null;
+  document.querySelectorAll('.desktop-nav a,#mobile-menu nav a,.footer nav a').forEach(link => {
+    if (active && link.hash === '#' + active.id) link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  });
+}
+function scheduleViewport() {
+  if (!scheduled) {
+    scheduled = true;
+    requestAnimationFrame(updateViewport);
+  }
+}
+window.addEventListener('scroll',scheduleViewport,{passive:true});
+window.addEventListener('resize',scheduleViewport);
+updateViewport();
+
+const film = document.querySelector('#hero-film');
+function updateHero() {
+  const posterOnly = reducedMotion.matches || reducedData.matches || navigator.connection?.saveData;
+  const source = posterOnly ? '' : '/storage/app/media/academy/' +
+    (smallScreen.matches ? 'hero-flight-vertical.mp4' : 'hero-flight-wide.mp4');
+  if ((film.getAttribute('src') || '') === source) return;
+  film.poster = smallScreen.matches ? '/storage/app/media/academy/flight-sky-mobile.webp' : '/storage/app/media/academy/hero-flight-wide-poster.jpg';
+  if (!source) {
+    film.pause();
+    film.removeAttribute('src');
+    film.load();
+  } else {
+    film.poster = smallScreen.matches ? '/storage/app/media/academy/flight-sky-mobile.webp' : '/storage/app/media/academy/hero-flight-wide-poster.jpg';
+    film.src = source;
+    film.play().catch(() => film.classList.remove('playing'));
+  }
+}
+film.addEventListener('playing',() => film.classList.add('playing'));
+film.addEventListener('error',() => film.classList.remove('playing'));
+[smallScreen,reducedMotion,reducedData,navigator.connection].forEach(signal => signal?.addEventListener('change',updateHero));
+// Let the high-priority poster paint before the video competes for bandwidth.
+const firstPoster = document.querySelector('.hero-poster img');
+const pageLoaded = document.readyState === 'complete' ? Promise.resolve() :
+  new Promise(resolve => window.addEventListener('load',resolve,{once:true}));
+Promise.all([firstPoster.decode().catch(() => {}), pageLoaded]).then(() => {
+  if ('requestIdleCallback' in window) requestIdleCallback(updateHero, { timeout: 1200 });
+  else requestAnimationFrame(updateHero);
+});
+
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  document.documentElement.classList.add('reveal-enabled');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove('waiting');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {rootMargin:'0px 0px 32px'});
+  document.querySelectorAll('.band > .wrap').forEach(content => {
+    content.classList.add('reveal','waiting');
+    observer.observe(content);
+  });
+}
+const player = document.querySelector('#player');
+const playerBody = document.querySelector('#player-body');
+let materialTrigger;
+player.setAttribute('aria-labelledby','player-title');
+function openMaterial(button) {
+  materialTrigger = button;
+  const kind = button.dataset.media;
+  const title = button.querySelector('span').firstChild.textContent;
+  document.querySelector('#player-title').textContent = title;
+  player.showModal();
+  const isIntro = kind === 'intro';
+  const src = isIntro ? config.introVideo : button.dataset.video;
+  const video = document.createElement('video');
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = 'none';
+  video.poster = button.dataset.poster || '/storage/app/media/academy/workshop.jpg';
+  video.setAttribute('aria-label', title);
+  if (button.hasAttribute('data-vertical')) video.classList.add('vertical');
+  if (!isIntro) video.muted = true;
+  video.src = src;
+  video.addEventListener('error', () => {
+    const message = document.createElement('p');
+    message.textContent = 'Видео не загрузилось. ';
+    const link = document.createElement('a');
+    link.href = src;
+    link.textContent = 'Открыть видео отдельно';
+    message.append(link);
+    playerBody.append(message);
+  }, {once:true});
+  playerBody.append(video);
+  video.play().catch(() => {});
+}
+document.querySelectorAll('[data-media]').forEach(button => button.addEventListener('click',() => openMaterial(button)));
+function closePlayer() {
+  player.close();
+  playerBody.replaceChildren();
+  materialTrigger?.focus({ preventScroll:true });
+  materialTrigger = null;
+}
+player.querySelector('[data-dismiss]').addEventListener('click',closePlayer);
+player.addEventListener('cancel',event => {
+  event.preventDefault();
+  closePlayer();
+});
+
+
+</script>
+</body></html>
+
+{% endverbatim %}
